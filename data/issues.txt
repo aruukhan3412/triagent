@@ -1,0 +1,2951 @@
+编号：#31171
+问题：在应用里切换左侧标签时，整个页面都进入加载状态
+说明：点左侧标签，标签栏消失，整页变成加载画面。期望只在对应区域显示加载。
+英文标题：No global loading when switching tabs in apps
+用户看到的现象（原文）：After entering an app, switching the left-hand tab puts it in a loading state. However, this loading state causes the entire tab to disappear, and then the whole app page turns into a loading screen.
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31171
+
+编号：#39154
+问题：Nginx 重启后记住了错误的后端地址
+说明：Nginx 只在启动时解析一次 api 等服务的地址，之后一直使用旧地址，导致请求发到错误的地方。
+英文标题：fix(docker): nginx caches wrong upstream IP after restart when host DNS search domains resolve service names externally
+类型：Bug
+状态：已处理
+版本：1.15.0
+链接：https://github.com/langgenius/dify/issues/39154
+
+编号：#39402
+问题：连接 RAGFlow 外部知识库时，地址校验失败
+说明：填写 RAGFlow 的检索接口地址，保存时报错 invalid_param。原因是校验时发送了空的 POST 请求。
+英文标题：External Knowledge endpoint validation fails with RAGFlow Dify Retrieval API due to empty POST request
+类型：Bug
+状态：已处理
+版本：1.16.0
+链接：https://github.com/langgenius/dify/issues/39402
+
+编号：#39745
+问题：工作流页面一直显示“正在同步数据”
+说明：1.16.1 打开工作流编辑页，一直停在同步数据，无法操作。与协作功能和 WebSocket 有关。
+英文标题：Dify 1.16.1 - Infinite "Syncing Data" State Related to Collaboration/WebSocket Subsystem
+类型：Bug
+状态：已处理
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/39745
+
+编号：#39977
+问题：迭代节点开启并行后，输出为空
+英文标题：Iteration Node Returns Empty Output When Parallel Mode Is Enabled
+用户看到的现象（原文）：With Parallel Mode enabled, the Iteration node reports Success but the output array only contains null , meaning the sub-step results are lost or not being collected/aggregated properly in parallel execution.
+类型：Bug
+状态：处理中
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/39977
+
+编号：#40076
+问题：人工输入流程结束后，聊天输入框仍然不能用
+英文标题：[Bug] Chatflow with Human Input node: input box remains disabled after workflow completion in v1.16.1
+用户看到的现象（原文）：After the workflow fully completes (including the final Answer output), the chat input box remains disabled (greyed out / non-interactive). The user must manually refresh the browser page to regain the ability to type and send new messages. This behavior is
+类型：Bug
+状态：已处理
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/40076
+
+编号：#40457
+问题：用 Weaviate 时，删除文档后向量没有真正删除
+说明：界面显示删除成功，但向量库里的数据还在，仍然会被检索到。
+英文标题：Weaviate: deleting a document never removes its vectors — delete_by_ids passes Dify segment ids to delete_by_id as object UUIDs
+类型：Bug
+状态：处理中
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/40457
+
+编号：#40671
+问题：Agent 没有调用工具，却说调用成功了
+英文标题：Agent (FunctionCalling strategy) fabricates tool-call success without executing the tool — correlated with semantic proximity between input data and the Agent's own instruction vocabulary
+用户看到的现象（原文）：Confident, well-formatted success messages are generated with an empty tool_responses array in the raw trace — indistinguishable from a genuine success without inspecting the trace directly. This occurs probabilistically, correlated with semantic overlap
+类型：Bug
+状态：处理中
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/40671
+
+编号：#40755
+问题：希望知识库支持知识图谱
+英文标题：[Feature Request] Native Knowledge Graph / GraphRAG support for built‑in knowledge base
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Self‑check - [x] I have searched existing issues and discussions, no exactly matching feature request. Is your feature request related to a problem? Please describe. Our
+类型：新需求
+状态：已关闭，暂不处理
+链接：https://github.com/langgenius/dify/issues/40755
+
+编号：#40874
+问题：Agent 模式上传文件后，界面不显示文件
+英文标题：v1.16 Agent mode: uploaded files not displayed in UI and file variables invalid in build
+用户看到的现象（原文）：The file appears successfully uploaded in the UI (file name and size are displayed). After clicking "Start Build", the Agent responds: "I currently do not see the file you uploaded. I just checked the sandbox workspace for this run... In other words, you have
+类型：Bug
+状态：处理中
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/40874
+
+编号：#41011
+问题：HTTP 请求节点超时
+英文标题：http node request timeout
+用户看到的现象（原文）：HTTP_REQUEST_MAX_CONNECT_TIMEOUT=300 HTTP_REQUEST_MAX_READ_TIMEOUT=600 HTTP_REQUEST_MAX_WRITE_TIMEOUT=600 A timeout of 600 seconds was set, but it timed out after just one minute.
+类型：Bug
+状态：已处理
+版本：1.14.2
+链接：https://github.com/langgenius/dify/issues/41011
+
+编号：#41059
+问题：第二轮对话带附件时报错
+英文标题：If the first round of conversation includes attachments, and the second round also includes attachments, an error will occur. The large model I used is Qwen 3.8-27B-FP8.
+用户看到的现象（原文）：report an error：{ "text": "处理失败！", "error_message": "req_id: 28798a2a82 PluginInvokeError: {\"args\":{\"description\":\"[models] Error: API request failed with status code 400: {\\\"error\\\":{\\\"message\\\":\\\"Unsupported chat content part type: 'file'.
+报错原文："error_type": "PluginInvokeError"
+类型：Bug
+状态：处理中
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/41059
+
+编号：#41162
+问题：Gmail 触发器 7 天后自动停止
+英文标题：[Bug] Gmail trigger silently stops after 7 days: subscription expires_at is persisted as -1
+用户看到的现象（原文）：expires_at is persisted as -1 . According to the trigger plugin documentation, -1 means the subscription never expires and Dify will never call _refresh_subscription() again. The Gmail users.watch lease therefore expires after 7 days and the trigger stops
+类型：Bug
+状态：已处理
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/41162
+
+编号：#41214
+问题：定时任务设为每 10 分钟，过几天自动变成每 2 分钟
+英文标题：I clearly set the trigger to run every 10 minutes, but every 3–5 days, it automatically changes to every 2 minutes.
+用户看到的现象（原文）：However, when I perform the following steps, it returns to normal, but after 3–5 days, the trigger still changes from once every 10 minutes to once every 2 minutes. sudo docker compose -p dify down sudo docker compose -p dify up -d
+类型：Bug
+状态：已关闭，暂不处理
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/41214
+
+编号：#41287
+问题：删除 MCP 服务失败，返回 422
+说明：1.17.0 在工具页删除 MCP，接口提示缺少 provider_id，删除不了。
+英文标题：Deleting an MCP provider fails because the DELETE JSON body is ignored
+类型：Bug
+状态：已处理
+版本：1.17.0
+链接：https://github.com/langgenius/dify/issues/41287
+
+编号：#41307
+问题：无法上传技能压缩包
+英文标题：1.17.0 The Skill function module is unable to upload the "skill.zip" package.
+用户看到的现象（原文）：1.17.0 The Skill function module is unable to upload the "skill.zip" package.
+类型：Bug
+状态：已处理
+版本：1.17.0
+链接：https://github.com/langgenius/dify/issues/41307
+
+编号：#41314
+问题：编辑者角色打开页面时，反复出现 403
+说明：1.17.0 中，编辑者访问默认模型接口没有权限，浏览器不断请求并返回 403。
+英文标题：Bug: Model Provider page triggers repeated 403 storm for editor-role members after #41100 added admin guard to GET /workspaces/current/default-model
+类型：Bug
+状态：已处理
+版本：1.17.0
+链接：https://github.com/langgenius/dify/issues/41314
+
+编号：#41331
+问题：工作流超过 1MB 时，编辑页连接反复断开
+说明：大型工作流的数据超过 WebSocket 默认大小限制，页面反复同步，无法编辑和保存。
+英文标题：Added a default value for the WebSocket communication size limit.
+类型：Bug
+状态：已处理
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/41331
+
+编号：#41451
+问题：画布的网格点盖住了节点和菜单
+英文标题：Workflow canvas dot grid renders above nodes, configuration panels, and menus in Dify 1.17.0
+用户看到的现象（原文）：Actual Behavior The canvas dot grid is rendered above or through nearly every surface in the Studio editor. The dots cover workflow nodes, the LLM configuration panel on the right, the variable inspector at the bottom, toolbars, and menu areas. This makes the
+类型：Bug
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/41451
+
+编号：#41556
+问题：流式输出卡顿，一段一段地出来
+英文标题：The streaming output is lagging, with data being sent in chunks
+用户看到的现象（原文）：I use https，The streaming output is lagging, with data being sent in chunks
+类型：Bug
+状态：已关闭，暂不处理
+版本：1.16.0
+链接：https://github.com/langgenius/dify/issues/41556
+
+编号：#41616
+问题：Agent 结束时有未处理的工具调用，之后无法继续对话
+英文标题：Agent V2 cannot continue conversation after a run ends with unprocessed tool calls
+用户看到的现象（原文）：After the previous Agent run has ended, the conversation appears to be available for continuing. However, when a new user prompt is submitted, the Agent runtime rejects the request because the message history still contains an unprocessed tool call. The
+报错原文：After an Agent run is stopped, cancelled, or terminated, Dify should correctly finalize or mark any pending tool calls as interrupted/failed.
+类型：Bug
+状态：已处理
+版本：1.17.0
+链接：https://github.com/langgenius/dify/issues/41616
+
+编号：#41734
+问题：在 Chatflow 里调用 Agent 应用，记忆不生效
+英文标题：Agent App memory is not working when invoked from Chatflow in Dify 1.16
+用户看到的现象（原文）：The conversation_id appears to be passed correctly, but the memory runtime reports: memory: reserved_not_executed As a result, the Agent behaves as if there is no previous conversation context.
+类型：Bug
+状态：已处理
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/41734
+
+编号：#41849
+问题：希望支持下载插件的离线安装包
+英文标题：Support downloading offline package of plugins
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Support downloading offline packages of plugins. Many production environments do not support networking, making it impossible to install plug-in packages (with
+类型：新需求
+状态：已关闭，暂不处理
+链接：https://github.com/langgenius/dify/issues/41849
+
+编号：#41854
+问题：建议问题接口总是返回空内容
+英文标题：suggested-question API request always return empty content
+用户看到的现象（原文）：the content AI answers is pretty rich, but sugestion-question always return empty content
+类型：Bug
+状态：处理中
+版本：1.17.0
+链接：https://github.com/langgenius/dify/issues/41854
+
+编号：#41864
+问题：希望能对比两次工作流运行的结果
+英文标题：Add a workflow run comparison view for debugging and performance analysis
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. When developing and debugging complex Dify workflows, it is common to run the same workflow multiple times after changing a prompt, model, node configuration, or input.
+类型：新需求
+状态：已关闭，暂不处理
+链接：https://github.com/langgenius/dify/issues/41864
+
+编号：#42133
+问题：无法删除 OpenAI 兼容类型的模型
+英文标题：I am can‘t’ delete models under the "OpenAI-API-compatible" category in the latest version of Dify.
+用户看到的现象（原文）：[("type":"missing","loc":["model"],"msg":"Field required","input":0."url":" this pull Can it solve my problem?
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/42133
+
+编号：#42245
+问题：希望能按运行状态筛选工作流记录
+英文标题：Support filtering workflow execution history by run status (Success / Failure / Partial success)
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. I am using Dify workflow in production. When checking workflow execution logs, there is no status filter on the execution history page. I cannot quickly filter only the
+报错原文：Every day there are a large number of workflow executions. I have to manually flip pages and look through all successful records one by one to find failed
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/42245
+
+编号：#42265
+问题：希望能查看 Agent 的执行日志
+英文标题：[Feature Request] Agent V2: Support viewing execution logs (tool calls, intermediate reasoning steps)
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. When using Agent V2 (Agents app type) in Dify 1.17.x, there is no way to view execution logs . The log detail panel only shows conversation ID, messages, and feedback
+报错原文：- Error traces for failed tool calls
+类型：新需求
+状态：已关闭，暂不处理
+链接：https://github.com/langgenius/dify/issues/42265
+
+编号：#42309
+问题：希望在聊天窗口显示上下文用量
+英文标题：Context usage indicator in the chat window
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. I am building a lot of agents with the new Agent v2, especially the interaction with workflows and custom tools. Really loving it so far. The chat window is my main entry
+类型：新需求
+状态：已关闭，暂不处理
+链接：https://github.com/langgenius/dify/issues/42309
+
+编号：#42346
+问题：希望自动生成知识库描述
+英文标题：Automatically generate knowledge base descriptions using the default system LLM
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Knowledge base descriptions currently need to be written manually. This becomes time-consuming and error-prone when a knowledge base contains many documents or its
+类型：新需求
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/42346
+
+编号：#42433
+问题：安装本地插件时提示没有权限
+英文标题：Local plugin installation fails with Permission Denied (os error 13) on .uv-cache
+用户看到的现象（原文）：AI summary: When installing local plugin packages in a Docker environment, the uv package manager fails to write/rename files in /app/storage/cwd/.uv-cache/ due to permission denied (os error 13). The plugin runtime sandbox lacks proper write permissions for
+报错原文：failed to launch plugin: failed to install dependencies: failed to install dependencies: exit status 1, output: DEBUG Searching for user configuration in:
+类型：Bug
+状态：已处理
+版本：1.17.1
+链接：https://github.com/langgenius/dify/issues/42433
+
+编号：#42496
+问题：希望人工审核节点可以指定审批人
+英文标题：Support specifying designated assignees/approvers for Human-in-the-Loop nodes
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Currently, in the Human-in-the-Loop (HITL) node of Dify, any user with access can approve or review the execution. In many enterprise workflows or multi-user
+类型：新需求
+状态：已关闭，暂不处理
+链接：https://github.com/langgenius/dify/issues/42496
+
+编号：#43134
+问题：应用日志漏掉了同一时间创建的消息
+英文标题：App logs skip chat messages that share the same created_at
+用户看到的现象（原文）：msg-5 is never shown. Messages with the same created_at also have no fixed order. The Logs page shows msg-12 before msg-13 , but the SQL query above returns msg-13 before msg-12 .
+报错原文：- _list_chat_messages in api/controllers/console/app/message.py sorts only by created_at (L471, L478 in 1.17.1). For the next page, it keeps only rows with
+类型：Bug
+状态：已关闭，暂不处理
+版本：1.17.1
+链接：https://github.com/langgenius/dify/issues/43134
+
+编号：#43312
+问题：在迭代里更新的会话变量，主流程里没有保存
+英文标题：Conversation variables updated in iteration do not persist in main flow
+用户看到的现象（原文）：The conversation variable reverts to the previous value once the iteration finishes, so the downstream answer node produces an empty response.
+类型：Bug
+状态：已处理
+版本：1.17.1
+链接：https://github.com/langgenius/dify/issues/43312
+
+编号：#43536
+问题：使用 Qdrant 时，标注回复功能报错
+英文标题：Annotation Reply fails with Qdrant: "Dataset Collection Bindings does not exist!"
+用户看到的现象（原文）：Annotation Reply activation fails consistently with: ValueError: Dataset Collection Bindings does not exist! The newly created ANNOTATION DatasetCollectionBinding is flushed using the explicit SQLAlchemy session owned by enable_annotation_reply_task, but
+报错原文：The task fails during Qdrant vector initialization with: "ValueError: Dataset Collection Bindings does not exist!"
+类型：Bug
+状态：已处理
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/43536
+
+编号：#43616
+问题：重新邀请被移除的成员，提示找不到工作空间
+英文标题：Re-inviting a removed active member still fails with “workspace not found” when RBAC is disabled
+用户看到的现象（原文）：The user cannot rejoin the workspace and encounters a workspace not found error.
+类型：Bug
+状态：已处理
+版本：1.17.0
+链接：https://github.com/langgenius/dify/issues/43616
+
+编号：#43626
+问题：定时触发的时间没有考虑夏令时
+英文标题：UTC offset label ignores DST in Schedule Trigger execution times
+用户看到的现象（原文）：Every run shows (UTC-5), including runs in October. Next 5 execution times: October 8, 2026, 12:00 AM (UTC-5) October 9, 2026, 12:00 AM (UTC-5) October 10, 2026, 12:00 AM (UTC-5) October 11, 2026, 12:00 AM (UTC-5) October 12, 2026, 12:00 AM (UTC-5) Browser
+类型：Bug
+状态：已处理
+版本：1.17.1
+链接：https://github.com/langgenius/dify/issues/43626
+
+编号：#43644
+问题：变量名是 constructor 等特殊单词时，识别出错
+说明：变量名与 JavaScript 内置属性同名时，会被误判为重复或被丢掉。
+英文标题：Variable named after an Object.prototype member breaks hasDuplicateStr/getVars
+类型：Bug
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/43644
+
+编号：#43923
+问题：每小时触发的列表，月底会跳过一个月
+英文标题：Schedule Trigger hourly list skips a month at month end
+用户看到的现象（原文）：The list shows October 31, 12:00 AM right after September 30, 11:00 PM. One whole month is skipped. On Dec 31, the list and the node card show February 1, 2027. The bug comes from getNextExecutionTimes in
+类型：Bug
+状态：已处理
+版本：1.17.1
+链接：https://github.com/langgenius/dify/issues/43923
+
+编号：#44060
+问题：迭代节点只能看到最后一次的结果
+说明：迭代执行多次，点进去只能看到最后一次，其他几次的结果看不到。
+英文标题：迭代节点数显示问题
+用户看到的现象（原文）：1、使用迭代节点，进行处理，执行迭代超过2次以上； 2、显示有超过2个迭代数量，点击进入到迭代次数页面，只能看到最后1次的迭代节点，其它次数的迭代结果，都无法看到；
+类型：Bug
+状态：已处理
+版本：1.17.1
+链接：https://github.com/langgenius/dify/issues/44060
+
+编号：#44080
+问题：使用 DeepSeek 时，结构化输出取到了思考过程里的内容
+英文标题：[Bug] DeepSeek + Structured Output: parser extracts JSON from the reasoning block (), so placeholder values ("string" / "..." / the whole Schema) reach downstream while the run reports succeeded
+用户看到的现象（原文）：structured_output is parsed out of the reasoning block , not the final answer — and every run still reports succeeded , with no error anywhere in the UI (all 14 nodes green, exceptions_count = 0 ). This is a silent failure: the only way I noticed was reading
+类型：Bug
+状态：已处理
+版本：1.17.1
+链接：https://github.com/langgenius/dify/issues/44080
+
+编号：#44188
+问题：Redis 连接重置后，后台任务不再执行
+英文标题：[Bug] Dify 1.17.1 worker stops consuming Celery tasks after Redis connection reset
+用户看到的现象（原文）：After the Redis connection was reset, the worker logged that it was trying to reconnect, but I did not observe it resume consuming Celery tasks. The worker container remained running, and worker_beat continued running. Redis and the host were reachable.
+报错原文：3. The worker logs Connection to broker lost. Trying to re-establish the connection... , followed by ConnectionResetError: [Errno 104] Connection reset by peer
+类型：Bug
+状态：处理中
+版本：1.17.1
+链接：https://github.com/langgenius/dify/issues/44188
+
+编号：#44195
+问题：在 LLM 节点选择模型后，页面崩溃
+英文标题：app crash down after select model in llm node
+用户看到的现象（原文）：1.create new chatflow application, 2. select model(from provider deepseek or qwen) in llm node, 3. refresh the page. result: app crash down when rendering
+类型：Bug
+状态：已关闭，暂不处理
+版本：1.17.0
+链接：https://github.com/langgenius/dify/issues/44195
+
+编号：#44272
+问题：用链接上传视频等文件时，用错了大小限制
+说明：通过链接上传的视频按普通文件的大小限制处理，明明没超过视频上限也被拒绝。
+英文标题：Remote file upload preflight uses ordinary limits for media extensions
+类型：Bug
+状态：已处理
+版本：3.13.12
+链接：https://github.com/langgenius/dify/issues/44272
+
+编号：#44445
+问题：回答的引用来源里，同一篇文档出现多次
+说明：一次检索命中同一篇文档的多个片段时，引用列表重复显示这篇文档。
+英文标题：[Bug] Workflow citations can repeat a document returned in multiple retrieval segments
+用户看到的现象（原文）：The same source document is included multiple times in the response citation metadata when a single retrieval event contains multiple matching segments from that document.
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/44445
+
+编号：#44742
+问题：MCP 工具删除后重新添加就不能用了
+英文标题：[Bug] MCP tools break after removing and re-adding in 1.18.0, throwing "TypeError: object of type 'NoneType' has no len()"
+用户看到的现象（原文）：Re-adding an MCP tool in 1.18.0 causes the tool name to be altered (underscore replaced by a space), which breaks the parameter mapping. This results in agent_input.value becoming None and causes the workflow to crash with TypeError: object of type 'NoneType'
+报错原文：TypeError: object of type 'NoneType' has no len()
+类型：Bug
+状态：已处理
+版本：1.18.0
+链接：https://github.com/langgenius/dify/issues/44742
+
+编号：#44955
+问题：修改工具节点的超时时间不生效
+英文标题：Does changing the default 600-second timeout for tool nodes in Dify 1.16.1 not work?
+用户看到的现象（原文）：I also changed every setting related to "600s" in both the .env and docker-compose.yaml files, but it made no difference (still not working).
+类型：Bug
+状态：已处理
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/44955
+
+编号：#45147
+问题：画布上有些节点点不动，像被禁用了
+说明：升级到 1.18.0 后，部分节点点击没反应，控制台报错 crypto.randomUUID is not a function。
+英文标题：Some nodes on the canvas function abnormally and are intermittently disabled.
+用户看到的现象（原文）：The input boxes of some nodes are intermittently disabled and may work normally after multiple clicks.
+报错原文：Uncaught TypeError: crypto. randomUUID is not a function
+类型：Bug
+状态：已处理
+版本：1.18.0
+链接：https://github.com/langgenius/dify/issues/45147
+
+编号：#45224
+问题：模型返回的 JSON 不是对象时，解析报错
+说明：模型只返回一个数字或字符串时，解析函数抛出 TypeError，或者错误地通过了检查。
+英文标题：parse_and_check_json_markdown raises TypeError (or silently passes validation) on non-dict LLM output
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/45224
+
+编号：#45323
+问题：升级到 1.18.0 后，LLM 节点变慢了
+英文标题：After upgrading from version 1.15.0 to version 1.18.0, the execution of the LLM node has become slower
+用户看到的现象（原文）：1.15.0：运行时间：0.928s 总token数：830tokens 1.18.0：运行时间：6.673s 总token数：1816tokens ----------------------------------------------------------- 1.15.0：运行时间：0.992s 总token数：830tokens 1.18.0：运行时间：4.317s 总token数：1396tokens
+类型：Bug
+状态：已处理
+版本：1.18.0
+链接：https://github.com/langgenius/dify/issues/45323
+
+编号：#45539
+问题：希望支持个人访问令牌
+英文标题：support personal access token
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. support personal access token 2. Additional context or comments 3. Can you help us with this feature? - [x] I am interested in contributing to this feature.
+类型：新需求
+状态：已关闭，暂不处理
+链接：https://github.com/langgenius/dify/issues/45539
+
+编号：#45673
+问题：第一轮上传 TXT 后，第二轮 Agent 报错
+英文标题：After the TXT file is uploaded in the first conversation,the agent node reports an error in the second round of conversation
+用户看到的现象（原文）：Error Message Excerpt: "error_type":"Exception","message":"invoke llm model failed: request failed with status code: 400 and respond with: {\"code\":\"invalid_param\",\"message\":\"req_id: 23172132e1 PluginInvokeError:
+类型：Bug
+状态：处理中
+版本：1.18.0
+链接：https://github.com/langgenius/dify/issues/45673
+
+编号：#45723
+问题：升级插件时，安装次数统计失败导致整个升级报 500
+说明：统计安装次数的请求返回 404，没有处理这个错误，插件升级被中断。
+英文标题：[Bug] Marketplace install-count 404 aborts manual plugin upgrades with HTTP 500
+用户看到的现象（原文）：In the already-downloaded-package branch, the API synchronously calls marketplace.record_install_plugin_event(new_plugin_unique_identifier) . The helper calls response.raise_for_status() without error isolation. A Marketplace 404 raises httpx.HTTPStatusError
+报错原文：Manual Marketplace plugin upgrades can fail before the actual upgrade is requested because the synchronous installation-count request returns HTTP 404.
+类型：Bug
+状态：处理中
+版本：1.18.0
+链接：https://github.com/langgenius/dify/issues/45723
+
+编号：#45753
+问题：网页应用里提交人工输入表单，提示 404
+说明：1.19.0 中，在发布的网页应用里提交人工输入表单，返回 Form not found，流程一直停住。
+英文标题：Web App: submitting a Human Input form returns 404 "Form not found" and the run stays paused (regression in 1.19.0)
+类型：Bug
+状态：已处理
+版本：1.19.0
+链接：https://github.com/langgenius/dify/issues/45753
+
+编号：#46006
+问题：HTTP 请求节点无法设置参数
+英文标题：HTTP request node - cannot set parameters
+用户看到的现象（原文）：Using an HTTP node there are some problems trying to set query parameters. For example, after setting the KEY of the first param, it is not possible to click on the textarea to specify the VALUE of the params. Even using the TAB button on the keyboard does
+类型：Bug
+状态：已处理
+版本：1.18.0
+链接：https://github.com/langgenius/dify/issues/46006
+
+编号：#46911
+问题：希望人工输入表单支持日期和时间选择
+英文标题：Feature Request: Add Date and DateTime Picker Fields to Human Input (HITL) Forms
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. When using the Human Input node in Human-in-the-Loop (HITL) workflows, reviewers sometimes need to specify dates, such as approval effective dates, deadlines, or
+类型：新需求
+状态：已关闭，暂不处理
+链接：https://github.com/langgenius/dify/issues/46911
+
+编号：#47364
+问题：希望工作流更新后，作为工具的版本自动同步
+英文标题：feat(workflow-tool): Add an option to auto-sync "Workflow as Tool" when publishing workflow updates
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. I was using the Workflow as Tool feature to modularize a complex multi-agent stock analysis workflow (where a parent workflow invokes a child workflow tool inside an
+报错原文：2. Confusing Execution Logs : In the child workflow's Log/Tracing panel, the failed runs triggered by the parent workflow displayed outdated node names and
+类型：新需求
+状态：已关闭，暂不处理
+链接：https://github.com/langgenius/dify/issues/47364
+
+编号：#47454
+问题：希望能批量替换工作流里的模型
+英文标题：More conveniently replace the large language models used in each node of the work/chatflow.
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. In a relatively large work/chatflow, there are numerous nodes related to the capabilities of large models, such as large model nodes, question classifiers, parameter
+类型：新需求
+状态：已关闭，暂不处理
+链接：https://github.com/langgenius/dify/issues/47454
+
+编号：#47568
+问题：清理日志时，误删了还在使用的对话
+英文标题：Workflow log cleanup deletes still-active Chatflow conversations and their conversation variables
+用户看到的现象（原文）：The job deletes the whole conversation: - The conversations row and all of its workflow_conversation_variables rows are deleted. - Message 2 is not deleted, so it is left pointing to a conversation that no longer exists. - The conversation disappears from the
+报错原文：- Continuing it (step 8) returns 404 Conversation Not Exists.
+类型：Bug
+状态：已处理
+版本：1.20.0
+链接：https://github.com/langgenius/dify/issues/47568
+
+编号：#47827
+问题：部署在 ECS 上，内存占用一直上涨
+英文标题：Memory usage continues to increase in ECS deployment (v1.18.0)
+用户看到的现象（原文）：Steps to Reproduce Deploy Dify version 1.18.0 on AWS ECS using image 1.18.0 from docker hub Set up an application (e.g., a simple chatbot or a RAG application). Send some API requests to the application or use it through the web interface. Monitor the memory
+类型：Bug
+状态：处理中
+版本：1.18.0
+链接：https://github.com/langgenius/dify/issues/47827
+
+编号：#28973
+问题：智能体节点在网页调试正常，用接口调用却返回空
+英文标题：The workflow agent node web interface debugs normally, but the API call returns empty.
+用户看到的现象（原文）：My workflow AGENT node configuration is shown in the image, and it includes a time tool. When I was debugging in the web interface, the AGENT node could correctly use the tool to return the current time. However, when I call it via the API, it returns null.
+类型：Bug
+状态：已处理
+版本：1.8.1
+链接：https://github.com/langgenius/dify/issues/28973
+
+编号：#28974
+问题：代码执行模块报错：Operation not permitted
+英文标题：Code execution module error: Operation not permitted
+用户看到的现象（原文）：Dify version 1.1.0 Cloud or Self Hosted Self Hosted (Source) Steps to reproduce ✔️ Expected Behavior normal ❌ Actual Behavior exception
+类型：Bug
+状态：已处理
+版本：1.1.0
+链接：https://github.com/langgenius/dify/issues/28974
+
+编号：#29038
+问题：加了多个定时触发器，只有一个会触发
+英文标题：When adding multiple scheduled triggers, they do not trigger correctly, but only one of them is triggered.
+用户看到的现象（原文）：Only one of the three was triggered
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29038
+
+编号：#29041
+问题：升级到 1.10 之前创建的对话，查消息记录时提示对话不存在
+英文标题：Conversation Not Exists error on /v1/messages route for conversations created before upgrade to 1.10.0
+用户看到的现象（原文）：/v1/messages returns a 404 error : { "code": "not_found", "message": "Conversation Not Exists. You have requested this URI [/v1/messages] but did you mean /v1/messages or /v1/chat-messages or /api/messages ?", "status": 404 }
+报错原文：5. Try getting the messages from the conversation created above using the /v1/messages route (with user and conversation_id params) - 404 Conversation Not
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29041
+
+编号：#29044
+问题：数据量大的时候，知识库的元数据不能正常使用
+英文标题：metadata cannot be used normally when dealing with a large amount of data
+用户看到的现象（原文）：My knowledge base contains approximately 20,000 files, categorized using metadata. However, when I attempt to search using the knowledge base metadata API, an error is reported. { "query": "you know me", "retrieval_model": { "search_method": "hybrid_search",
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29044
+
+编号：#29090
+问题：分段里的图片显示不出来
+英文标题：Cannot visualize images in chunks
+用户看到的现象（原文）：I have installed Dify locally (version 1.9.0). I am trying to use a knowledge base with DOCX documents containing both text and images. When the documents are processed, chunks are generated, and image tags are created for the images present in the documents.
+类型：Bug
+状态：已处理
+版本：1.9.0
+链接：https://github.com/langgenius/dify/issues/29090
+
+编号：#29162
+问题：挂载命名卷后提示没有权限（PermissionDenied）
+英文标题：PermissionDenied in named volume
+用户看到的现象（原文）：2025-12-05 09:58:02.850 2025-12-05 01:58:02.848 ERROR [Dummy-1] [account_service.py:1295] - Setup account failed, email: , name: davidkhala 2025-12-05 09:58:02.850 Traceback (most recent call last): 2025-12-05 09:58:02.850 File
+报错原文：Setup failed: PermissionDenied (persistent) at write = permission denied Context: service: fs path: privkeys/15757a40-6636-449e-a560-1e9b202f5754/private.pem
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29162
+
+编号：#29173
+问题：升级到 1.10.1 后，知识库上传文件立刻失败
+英文标题：Knowledge base upload fails immediately after Dify 1.10.1 upgrade
+用户看到的现象（原文）：Knowledge base upload fails immediately after Dify 1.10.1 upgrade
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29173
+
+编号：#29187
+问题：使用 Gemini 3 Pro 预览版时，提示缺少思考签名
+英文标题：Gemini 3 pro preview no thoughtSignature INVALID_ARGUMENT
+用户看到的现象（原文）：Link to google api document :
+报错原文：{"args":{},"error_type":"ClientError","message":"400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Function call is missing a thought_signature in
+类型：Bug
+状态：已处理
+版本：1.10.1-fix.1
+链接：https://github.com/langgenius/dify/issues/29187
+
+编号：#29189
+问题：不同父分段下有完全相同的子分段时，只能检索到其中一个
+英文标题：When identical child chunks exist under multiple parents, only one parent gets retrieved.
+用户看到的现象（原文）：Only one parent chunk is returned. Switching to Milvus (edit .env , VECTOR_STORE=milvus , restart containers) makes the problem disappear—both parents are retrieved again.
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29189
+
+编号：#29208
+问题：Chatflow 的并行节点没有同时运行
+英文标题：Chatflow's concurrent nodes cannot run tasks in parallel.
+用户看到的现象（原文）：the actual execution process is sequential. [chatflow.yml](
+类型：Bug
+状态：已处理
+版本：1.9
+链接：https://github.com/langgenius/dify/issues/29208
+
+编号：#29209
+问题：模型返回的 JSON 格式不对，提示属性名要用双引号
+英文标题：Expecting property name enclosed in double quotes
+用户看到的现象（原文）：The knowledge base pipeline page is showing an error: Expecting property name enclosed in double quotes: line 5156 column 5 (char 576206). This error doesn't seem to be reported in the English interface.
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29209
+
+编号：#29221
+问题：应用详情加载不出来，应用打不开
+英文标题：Application details cannot be loaded and cannot open
+用户看到的现象（原文）：Application editing page can not be loaded, but it can still be called by the interface.
+类型：Bug
+状态：已处理
+版本：1.10.0
+链接：https://github.com/langgenius/dify/issues/29221
+
+编号：#29259
+问题：切换页面时，反复请求模型信息接口
+英文标题：[Bug] Excessive API Calls for Model Information on Page Navigation
+用户看到的现象（原文）：In fact, after repeated requests.
+类型：Bug
+状态：已处理
+版本：1.10.1-fix-1
+链接：https://github.com/langgenius/dify/issues/29259
+
+编号：#29280
+问题：简体中文文档用问答分段时失败
+英文标题：Q&A Segmentation Fails for Simplified Chinese Documents Despite Correct Language Selection
+用户看到的现象（原文）：When uploading a document with Simplified Chinese content and selecting "Simplified Chinese" (or the default "Chinese") in the language dropdown during dataset creation, Q&A segmentation fails silently: The UI shows no errors and appears to process the
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29280
+
+编号：#29282
+问题：升级到 1.10.1 后，模型管理和模型调用都失败，插件运行时报空指针
+英文标题：Model Management and Invocation Fail After Upgrading to 1.10.1 - Nil Pointer Dereference in Plugin Runtime
+用户看到的现象（原文）：After upgrading Dify from version 1.10.0 to 1.10.1, all model operations (add, delete, invoke) are failing. The plugin service encounters a runtime error (nil pointer dereference) when processing model schema requests, resulting in 500 Internal Server Error
+报错原文：2025-12-08 09:07:00.432 INFO [Dummy-853] [_client.py:1038] - HTTP Request: POST "HTTP/1.1 500 Internal Server Error"
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29282
+
+编号：#29291
+问题：打开插件页面时，解析插件服务的返回内容失败
+英文标题：Failed to parse response from plugin daemon when opening plugin page
+用户看到的现象（原文）：When I open the plugin page, the following error appears: Failed to parse response from plugin daemon to PluginDaemonBasicResponse [PluginListResponse], url: plugin/937678b7-6664-4a1b-b5a3-d6d55b318f32/management/list
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29291
+
+编号：#29316
+问题：节点还在运行，工作流却已经显示完成
+英文标题：Workflow incorrectly marked as completed while nodes are still executing, triggered by GeneratorExit in streaming response
+用户看到的现象（原文）：The workflow is incorrectly flagged as completed while a node is still processing. The logs show: GeneratorExit exceptions – occurring in GraphWorker-0 and GraphWorker-3 when receiving streamed responses (text/event-stream) for dispatch/model/schema. The
+报错原文：api-1 2025-12-09 00:00:45.775 DEBUG [GraphWorker-4] [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK',
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29316
+
+编号：#29343
+问题：网页应用运行 30 分钟后，页面上的运行结果被清空
+英文标题：After the web app runs for 30 minutes, the page's running data is cleared.
+用户看到的现象（原文）：There are no variables in the .env file to control the expiration time of web app pages.
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29343
+
+编号：#29411
+问题：自动保存不起作用
+英文标题：Auto-save not works
+用户看到的现象（原文）：Why doesn't the edited workflow trigger auto-save? When I close the tab, all my changes disappear. It only saves when I click “Publish.” Has the auto-save mechanism changed?
+类型：Bug
+状态：已处理
+版本：1.10.1-fix.1
+链接：https://github.com/langgenius/dify/issues/29411
+
+编号：#29416
+问题：自定义模型的 API 密钥会明文传到前端
+英文标题：the API key configured in the custom model credentials will be sent to frontend in plaintext
+用户看到的现象（原文）：Please provide steps to reproduce. Steps to reproduce : 1. On Dify 1.10.1-fix.1, install the plugin: OpenAI-API-Compatible , version 0.0.25 2. Configure OpenAI-API-Compatible, add some LLM with API key 3. Go to Plugins page with Developer Tools opened and
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/29416
+
+编号：#29418
+问题：知识库文档一直卡在“索引中”
+英文标题：Dify Knowledge stuck at “Indexing”
+用户看到的现象（原文）：Inside the Dify Knowledge Base page, uploaded documents are stuck in “Indexing” status and never complete.
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29418
+
+编号：#29454
+问题：HTTP 请求节点的请求头里加了 Host 后，请求失败
+英文标题：When the Dify HTTP request includes a Host header in the Headers, the request fails.
+用户看到的现象（原文）：1. I have an HTTP request example as follows, which works successfully with normal curl and also succeeds in Dify. 2.I configured the HTTP node in Dify as follows: 3.The call from the Dify platform failed. 4.I noticed that the Squid logs show the Host header
+报错原文：The HTTP request failed.
+类型：Bug
+状态：已处理
+版本：1.10.0
+链接：https://github.com/langgenius/dify/issues/29454
+
+编号：#29488
+问题：聊天记录往上翻，加载不出更早的消息
+英文标题：Unable to load more chatflow history messages normally
+用户看到的现象（原文）：In a historical chat session record in chatflow where the number of messages exceeds 10, Dify only displays the latest 10 messages and does not show all messages before the 10th, and it keeps displaying "loading"; In the console, it was found that the
+类型：Bug
+状态：已处理
+版本：1.7.2
+链接：https://github.com/langgenius/dify/issues/29488
+
+编号：#29498
+问题：插件服务启动时连不上数据库，报 PANIC
+英文标题：[PANIC]failed to init dify plugin db: failed to connect to `host=db user=postgres database=postgres`: failed to receive message (unexpected EOF)
+用户看到的现象（原文）：docker compose升级到最新版本的时候报错：[PANIC]failed to init dify plugin db: failed to connect to host=db user=postgres database=postgres : failed to receive message (unexpected EOF)
+类型：Bug
+状态：已处理
+版本：1.10
+链接：https://github.com/langgenius/dify/issues/29498
+
+编号：#29531
+问题：升级到 1.11.0 后，聊天时报 uuid 错误
+英文标题：Updating version 1.11.0 resulted in a uuid error while chatting
+用户看到的现象（原文）：I encountered this issue when updating from 1.10.0-fix to 1.11.0, and I also rolled back a bit. After 1.10.0-fix, this problem did not occur
+类型：Bug
+状态：已处理
+版本：1.11.0
+链接：https://github.com/langgenius/dify/issues/29531
+
+编号：#29538
+问题：通义千问提示模型凭证不正确
+英文标题：[tongyi] Incorrect model credentials provided, please check and try again.
+用户看到的现象（原文）：llm node run with an error：[tongyi] Incorrect model credentials provided, please check and try again.
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/29538
+
+编号：#29544
+问题：登录成功后，又自动跳回登录页
+英文标题：After logging in, it automatically redirects back to the login page.“登录后，自动又跳回登录页”
+用户看到的现象（原文）：登录后再次，退回到登录页，其中wordspace那个接口 报的401类似权限的问题， After logging in, it redirects back to the login page again, and the wordspace endpoint returns a 401 error, indicating a permission-related issue.
+类型：Bug
+状态：已处理
+版本：1.11.0
+链接：https://github.com/langgenius/dify/issues/29544
+
+编号：#29555
+问题：读取文件时报 gbk 编码无法解码
+英文标题：'gbk' codec can't decode byte 0x88 in position 5854: illegal multibyte sequence
+用户看到的现象（原文）：The source code runs in Visual Studio Code: When I was performing the knowledge base conversion, an error occurred: 'gbk' codec can't decode byte 0x88 in position 5854: illegal multibyte sequence
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/29555
+
+编号：#29556
+问题：自动元数据过滤对自定义字段不生效
+英文标题：Automatic metadata filtering does not work with custom metadata field
+用户看到的现象（原文）：- Add custom metadata field summary to the dataset and maintain summary information for document - Use the dataset retrieval node in chatflow, enable metadata filtering and use automatic mode - The user's query information contains explicit keywords, but the
+类型：Bug
+状态：已处理
+版本：1.10.1-fix.1
+链接：https://github.com/langgenius/dify/issues/29556
+
+编号：#29600
+问题：token 用量没有统计出来
+英文标题：missing token usage
+用户看到的现象（原文）：reports 0 token used in chatflow logs
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29600
+
+编号：#29645
+问题：数据集使用 Milvus 时，配置校验报错
+英文标题：1 validation error for MilvusConfig in dataset
+用户看到的现象（原文）：1 validation error for MilvusConfig
+报错原文：When I update my dify to the version 1.11.x form 1.10.1-fix.1 ，and after i pressing save and process button, I got this error and stuck in this step, docker
+类型：Bug
+状态：已处理
+版本：1.11.x
+链接：https://github.com/langgenius/dify/issues/29645
+
+编号：#29660
+问题：自定义工具运行成功，界面却显示警告状态
+英文标题：Custom tool shows warning status in UI, but executes successfully
+用户看到的现象（原文）：After removing the [mem0ai]( the remaining custom tool ("SLIMS TOOLS") displays a yellow warning icon in the Tools management UI. When hovering over this warning icon, the tooltip displays the text: "Tool Removed". However, this status is incorrect because
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29660
+
+编号：#29688
+问题：手动停止工作流后，运行状态没有更新
+英文标题：The workflow status isn’t updated correctly when the workflow is manually stopped.
+用户看到的现象（原文）：The workflow status always remains "Running".
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29688
+
+编号：#29706
+问题：使用 multimodal-embedding-v1 时，提示下载链接出错
+英文标题：When using multimodal-embedding-v1 with Dify, the error message "download form URL error" appears.
+用户看到的现象（原文）：PluginInvokeError: {"args":{"description":"[models] Error: Response output is missing or does not contain embeddings: {\"status_code\": 400, \"request_id\": \"\", \"code\": \"InvalidParameter\", \"message\": \"download form url error\", \"output\": null,
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29706
+
+编号：#29734
+问题：问题分类器完全不能用
+英文标题：Question Classifier CANNOT WORK
+用户看到的现象（原文）：I hope to use the classifier to perform user intention classification. Below is the prompt for my large language model. 你是一个具备多伦对话的用户意图识别分类器，必须结合 system里Human和Assistant的多轮对话histories上下文内容 ，判断用户当前输入的核心意图。你的执行原则如下： 一、分类时需严格遵循的原则 1. 强关联历史对话 分类时必须结合
+类型：Bug
+状态：已处理
+版本：1.5.1
+链接：https://github.com/langgenius/dify/issues/29734
+
+编号：#29746
+问题：迭代节点遇到文件类型的结果时报错
+英文标题：when the Iteration node meet with File result, there is an error.
+用户看到的现象（原文）：I have modify source code to fix it, but there are so many relative files. The actual bug is involved after the file api/services/variable_truncator.py when this file added in some version, the bug is show. this bug do not appear in the old version without
+报错原文：raise AssertionError("this statement should be unreachable.")
+类型：Bug
+状态：已处理
+版本：1.9.1 to 1.11.1
+链接：https://github.com/langgenius/dify/issues/29746
+
+编号：#29750
+问题：知识库超过 100 个文件后，工作流里检索不到内容
+英文标题：retrieval not working in workflow for more than 100 files
+用户看到的现象（原文）：please see the detailed description in repo steps section. retrieval node returns empty json in a workflow:
+报错原文：api-1 raise ValueError(";\n".join(exceptions))
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29750
+
+编号：#29766
+问题：升级到 1.11.0 后，点“内容审查”设置会报错
+英文标题：After upgrading to version 1.11.0, clicking on "Set Content Review" in workflow and other nodes causes the page to become misaligned and chaotic, eventually resulting in a blank screen, which freezes the browser and forces the user to exit.
+用户看到的现象（原文）：After upgrading to version 1.11.0, clicking on "Set Content Review" in workflow and other nodes causes the page to become misaligned and chaotic, eventually resulting in a blank screen, which freezes the browser and forces the user to exit. Current browser
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29766
+
+编号：#29817
+问题：父子分段的分隔符不支持换行
+英文标题：Parent-child Chunker does not handle newline in delimiters in knowledge base pipeline mode
+用户看到的现象（原文）：The chunking result ends up with only one chunk (expect to be two parent chunks delimited by ---):
+报错原文："subchunk_max_length": 512,
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29817
+
+编号：#29820
+问题：对话的历史记录显示错乱
+英文标题：BUG: Chat conversation history is displayed incorrectly
+用户看到的现象（原文）：As shown in the video, I sent a message in the first conversation, then switched to the second conversation. When I switched back to the first conversation, the latest message was no longer visible.
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29820
+
+编号：#29835
+问题：从循环里复制节点粘贴到外面，仍被当成循环里的节点
+英文标题：Copied node pasted outside Loop is still treated as loop child and restricted to Exit Loop
+用户看到的现象（原文）：After copying a node from inside a Loop / Iteration and pasting it outside of the loop body, the pasted node is still treated as a loop child node. The pasted node behaves as if it were still inside the loop: In the node selection panel, the “Exit Loop”
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29835
+
+编号：#29862
+问题：升级到新版本后，提示登录密码错误
+英文标题：After updating to the new version, the login account password is incorrect
+用户看到的现象（原文）：The login report reported an incorrect password. After resetting it, the error still occurred
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29862
+
+编号：#29871
+问题：HTTP 请求节点要等 10 秒左右才发出请求
+英文标题：The http module is not working properly. It takes about 10 seconds of waiting for a request to be sent to the target service.
+用户看到的现象（原文）：When I use this HTTP module to request an intranet service, the HTTP module always takes more than 10 seconds before the intranet service receives and processes the request. I did the same operation in version 1.9.1, and this situation did not occur. I
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29871
+
+编号：#29876
+问题：工作流挂了多个知识库后，变得很慢，还检索失败
+英文标题：Severe Performance Breakdown and Retrieval Failure After Mounting Multiple Knowledge Bases in the Workflow's Knowledge Base Node
+用户看到的现象（原文）：Recall is slow and empty.
+报错原文：POSTGRES_MAX_CONNECTIONS=500
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29876
+
+编号：#29877
+问题：连接 Redis 超时，启动时 PANIC
+英文标题：[PANIC]init redis client failed: dial tcp 172.20.0.3:6379: i/o timeout
+用户看到的现象（原文）：I deployed Dify version 1.11.0 on a server using Docker, but encountered an error where containers are unable to connect to Redis. The specific error messages are as follows: sandbox-1 2025/12/18 10:18:28 server.go:18: [PANIC] failed to init config: open
+报错原文：plugin_daemon-1 2025/12/18 10:18:37 manager.go:130: [PANIC] init redis client failed: dial tcp 172.22.0.2:6379: i/o timeout
+类型：Bug
+状态：已处理
+版本：1.11.0
+链接：https://github.com/langgenius/dify/issues/29877
+
+编号：#29882
+问题：使用 CDN 时出现 403
+英文标题：Error 403 occurred when using CDN.
+用户看到的现象（原文）：The first time, I can normally access the page and set up the administrator account, but it does not redirect afterward. Instead, it keeps throwing errors on this page, with the following message: “Dify has been successfully installed. Please refresh the page
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29882
+
+编号：#29909
+问题：Webhook 触发器返回 404
+英文标题：webhook trigger return 404
+用户看到的现象（原文）：webhook trigger access access 404 I don't know if port 5001 should be mapped, currently Docker deployment is open to the public
+报错原文：Webhook trigger should return 200 instead of 404
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29909
+
+编号：#29913
+问题：升级插件时创建虚拟环境失败，提示 uv 资源暂时不可用
+英文标题：【Upgrade Failed】Failed to create virtual environment during plugin upgrade, prompting uv resource temporarily unavailable
+用户看到的现象（原文）：Dify version 1.11.1 Cloud or Self Hosted Self Hosted (Docker) Steps to reproduce ✔️ Expected Behavior he virtual environment can be created normally during the plugin upgrade process, and the upgrade can be completed smoothly and the plugin can be launched; ❌
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29913
+
+编号：#29934
+问题：提示不支持的变量类型：整数
+英文标题：not supported value type integer
+用户看到的现象（原文）：error occurred: not supported value type integer
+报错原文：y: 498.7257325320832
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29934
+
+编号：#29966
+问题：HTTP 请求节点提示 Name or service not known
+英文标题：HTTP Request Node: [Errno -2] Name or service not known
+用户看到的现象（原文）：When testing the HTTP request node, it returns ‘[Errno -2] Name or service not known’, and the API call fails to resolve the domain or connect to the target service, even though the request URL, method, and body format are correctly configured
+类型：Bug
+状态：已处理
+版本：v1.11.1
+链接：https://github.com/langgenius/dify/issues/29966
+
+编号：#29976
+问题：接口有输出结果，对话里却没有这条回复
+英文标题：dify1.11.1 Although workflow-runs generate output answers, the conversation lacks such responses.
+用户看到的现象（原文）：Although workflow-runs generate output answers, the conversation lacks such responses.
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/29976
+
+编号：#29977
+问题：使用 Gemini 时报错：'str' object has no attribute 'get'
+英文标题：When using Gemini as the model, the following error occurs:'str' object has no attribute 'get'
+用户看到的现象（原文）：When using Gemini as the model, the following error occurs:'str' object has no attribute 'get' This error appears regardless of whether you use the LLM node or the Agent node. However, the error does not occur when switching to other models such as GPT.
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/29977
+
+编号：#30014
+问题：代码执行失败，提示检查沙盒服务是否在运行
+英文标题：Failed to execute code, which is likely a network issue, please check if the sandbox service is running
+用户看到的现象（原文）：api-1 2025-12-23 03:16:33.808 ERROR [Thread-25 (_generate_worker)] [workflow_entry.py:111] - Unknown Error when workflow entry running api-1 Traceback (most recent call last): api-1 File "/app/api/core/workflow/workflow_entry.py", line 107, in run api-1 yield
+报错原文：api-1 RuntimeError: Failed to execute code, which is likely a network issue, please check if the sandbox service is running. ( Error: [Errno -2] Name or
+类型：Bug
+状态：已处理
+版本：1.11
+链接：https://github.com/langgenius/dify/issues/30014
+
+编号：#30030
+问题：把带文件列表默认值的工作流发布为工具时，校验失败
+英文标题：Bug: Validation error and "Tool already exists" conflict when publishing tool with Array[File] default value
+用户看到的现象（原文）：1. Pydantic throws a validation error because it fails to parse the file object (dict with base64Url/id) as a basic data type. 2. After the initial failure, the tool name/ID becomes "locked" in the database. 3. Any further attempts to publish result in an
+报错原文：6. Observe the first error: Pydantic validation error (expecting int/str/float/bool but got a dict/base64Url).
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30030
+
+编号：#30035
+问题：自定义工具一直运行，不返回结果
+英文标题：The custom tool keeps running and never returns any results.
+用户看到的现象（原文）：The custom tool is running but returns empty results.
+类型：Bug
+状态：已处理
+版本：1.10.1-fix
+链接：https://github.com/langgenius/dify/issues/30035
+
+编号：#30071
+问题：用接口上传和用网页上传，父子分段的结果不一样
+英文标题：Discrepancy in Parent-Child Segmentation Between API and Frontend Document Upload
+用户看到的现象（原文）：A 12MB document was split into 790 segments via the API , while using the client-side parent-child document segmentation resulted in only 88 segments .
+报错原文："max_tokens": 500,
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30071
+
+编号：#30074
+问题：安装插件时提示超过文件大小上限
+英文标题：When installing the plugin, an error message was displayed: Max file size reached.
+用户看到的现象（原文）：The limitations of the official packaging tool are inconsistent with those of the Dify platform.It is recommended to make them consistent so that plugin developers can clearly understand the constraints during the development process.
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30074
+
+编号：#30092
+问题：文档提取器处理 pptx 时提示没有权限访问 /home/dify
+英文标题：[Errno 13] Permission denied: '/home/dify' when uploading .pptx file in Document Extractor
+用户看到的现象（原文）：The process fails with a permission denied error([Errno 13] Permission denied: '/home/dify') related to the /home/dify directory.
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30092
+
+编号：#30097
+问题：循环里的 LLM 流式输出，前端显示不一致
+英文标题：Inconsistent Frontend Display for LLM Streaming Output in Loops (Dify 1.11.1)
+用户看到的现象（原文）：Content from some loop iterations is duplicated on the frontend;
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30097
+
+编号：#30117
+问题：用 Vertex AI 多模态模型做索引，卡住后变成错误
+英文标题：KB indexing stuck then becomes Error when using Vertex AI multimodalembedding@001
+用户看到的现象（原文）：- Indexing remains in Queued/Indexing for an extended period - Then dataset status becomes Error - docker-api-1 logs show only successful calls to plugin_daemon:5002 (200 OK), no explicit stack trace
+报错原文：2025-12-24 20:21:07.816 DEBUG [Dummy-134] [_trace.py:47] - connect_tcp.started host='marketplace.dify.ai' port=443 local_address=None timeout=5.0
+类型：Bug
+状态：已处理
+版本：v1.11.1
+链接：https://github.com/langgenius/dify/issues/30117
+
+编号：#30151
+问题：提示“请求插件服务失败”（Request to Plugin Daemon Service failed）
+英文标题：Request to Plugin Daemon Service failed
+用户看到的现象（原文）：Everything appears to be running normally at first, but after logging in, it seems that the plugin service is missing, and the system keeps throwing the following exceptions: 2025-12-25 15:10:59,156 INFO [_internal.py:97] 192.168.23.233 - - [25/Dec/2025
+报错原文：2025-12-25 15:10:59,320 ERROR [base.py:88] 2e9fa213a7 Request to Plugin Daemon Service failed
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30151
+
+编号：#30183
+问题：高负载下内存泄漏
+英文标题：Memory leak under high load
+用户看到的现象（原文）：Memory usage increases during testing and is not released.
+类型：Bug
+状态：已处理
+版本：v1.10.1-fix.1
+链接：https://github.com/langgenius/dify/issues/30183
+
+编号：#30196
+问题：云端版延迟忽高忽低，节点耗时和模型统计对不上
+英文标题：[Cloud] Severe Latency Instability and Discrepancy between Node Execution Time and LLM Stats
+用户看到的现象（原文）：Description: I am writing to report severe latency issues and statistical discrepancies experienced on the Cloud service. The performance is highly unstable even under identical testing conditions. Details of the Issue: 1. High and Unstable Latency I
+类型：Bug
+状态：已处理
+版本：v1.11.2
+链接：https://github.com/langgenius/dify/issues/30196
+
+编号：#30217
+问题：定时触发的工作流，第一次触发后变成每分钟执行一次
+英文标题：Workflow tasks of the schedule-trigger type always execute every minute after the first trigger
+用户看到的现象（原文）：After the workflow is triggered for the first time, it subsequently executes every minute regardless of the configured interval length.
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30217
+
+编号：#30225
+问题：知识库检索有时特别慢
+英文标题：Knowledge base retrieval may unexpectedly take a significant amount of time.
+用户看到的现象（原文）：During knowledge base retrieval, if the request sent to the vector model fails, the system will wait for several hundred seconds.
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30225
+
+编号：#30259
+问题：聊天消息加载顺序错乱，还会死循环
+英文标题：chat message loading race conditions, log disorder and infinite loops
+用户看到的现象（原文）：1. Message Loading Order Chaos: Messages appear in incorrect chronological order when scrolling to load more history 2. Infinite Loading Loop: Scrolling triggers continuous API requests, sometimes loading duplicate messages 3. Race Conditions: Multiple
+报错原文：// Listener 1: Uses loadMoreMessages (around line 505-592)
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30259
+
+编号：#30295
+问题：通用分段的分隔符不能用变量
+英文标题：The general chunker delimiter cannot utilize variables.
+用户看到的现象（原文）：{{ rag.1764134193043.Delimiter }} The variable was not converted to its actual value.just "delimiter"
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/30295
+
+编号：#30330
+问题：文件大小设置没有生效，节点仍提示文件太大
+英文标题：Not followed `WORKFLOW configuration` Node error `The node indicates that the file is too large, reaching the 30.0MB limit.`
+用户看到的现象（原文）：node error: The node indicates that the file is too large, reaching the 30.0MB limit. chrome devtools: no error output docker container docker-api-1: 2025-12-29 17:31:05.526 ERROR [GraphWorker-0] [node.py:168] - Node 1766714304597 failed to run Traceback
+报错原文：raise ValueError(f"File is too large which reached the limit of {max_file_size / 1024 / 1024}MB")
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/30330
+
+编号：#30331
+问题：更换检索模型后，知识库查不到内容
+英文标题：The knowledge base failed to retrieve information after the search model was changed.
+用户看到的现象（原文）：An error has occurred. Log as follows: 2025-12-29 17:38:38 2025-12-29 09:38:38.064 INFO [Dummy-8471] [retry_document_indexing_task.py:73] - Start retry document: 9c4d3f21-bcfc-4504-9e3d-de5d106153cc 2025-12-29 17:38:38 2025-12-29 09:38:38.071 INFO
+报错原文：2025-12-29 17:38:38 raise ValueError(f"{variable_entity.variable} is required in input form")
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30331
+
+编号：#30344
+问题：Agent 节点用 Tavily 工具并设置上下文后，报服务器内部错误
+英文标题：Agent node with Tavily tool and context setted will cause internal server error
+用户看到的现象（原文）：Blow is a normal case, agent with Tavily Search tool, and context is empty, and it will have no problem But after I set the context, an internal server error will happen. Failed to transform agent message: req_id: 98972cc4f7 PluginInvokeError:
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30344
+
+编号：#30379
+问题：用接口调 Chatflow，一直只收到 ping
+英文标题：stuck on event:ping when call chatflow API
+用户看到的现象（原文）：When invoking the chatflow API with streaming enabled, it frequently gets stuck on event:ping , and then after a long delay, the subsequent content is output all at once instead of being streamed. The model being used is gemini3-pro-preview in thinking mode.
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30379
+
+编号：#30380
+问题：第二次上传文件时，LLM 节点提示文件校验失败
+英文标题：LLM Node Throws file validation failed for file Error on Second File Upload in WebApp Chatflow
+用户看到的现象（原文）：The second and subsequent file uploads trigger a file validation failure in the LLM node.
+报错原文：Observe that the LLM node fails with the file validation failed for file error.
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/30380
+
+编号：#30390
+问题：迭代节点非常慢
+英文标题：Iteration Node is very slow.
+用户看到的现象（原文）：v1.11.2 In reality, the combined time of the two child nodes is only 2 seconds.
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30390
+
+编号：#30394
+问题：删掉视觉变量再关闭视觉后，应用不能运行
+英文标题：If we delete the vision variable and then disable vision, the app can no longer run due to a validation error
+用户看到的现象（原文）：The validation error occurs: Run failed: 1 validation error for LLMNodeData vision.configs.variable_selector 'str' instances are not allowed as a Sequence value [type=sequence_str, input_value='', input_type=str] If we export the DSL in this state, we'll see
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30394
+
+编号：#30435
+问题：代码节点调用外部接口时，响应特别慢
+英文标题：The code executor of Dify-1.11.2 has a very slow response when accessing the API interface.
+用户看到的现象（原文）：Dify-1.11.2 suffers from significant latency on the initial request to the target port when executing the code below: response = requests.post( api_url, json=payload, timeout=60 ) Nonetheless, all subsequent requests to the same port exhibit normal latency.
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30435
+
+编号：#30437
+问题：定时触发器没有按计划执行
+英文标题：Time Trigger doesn't work in schduled way
+用户看到的现象（原文）：Hi, I found sometimes the time trigger doesnt work as what i configured. For example, i had a test workflow which using time trigger and configured run in every minute. The workload is very easy, just like 'helo world'. But from logs i can see that the
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/30437
+
+编号：#30440
+问题：把机器人嵌入其他网站时，出现跨域错误
+英文标题：CORS subject running error when embed ANY BOT TO other WEBSITES
+用户看到的现象（原文）：Hi there, after several update from 1.10.0 and then 1.11.2. the CORS subject running error when embed ANY BOT TO OUTSIDE THE HOST WEBSITE. I always get error message "connection refuse" with a bot embed html code to this website. Previous, it still works
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30440
+
+编号：#30483
+问题：导入带插件的 DSL 时，插件加载或安装出错
+英文标题：Bug: Plugin load/install error when importing DSL with plugins (self-hosted Docker)
+用户看到的现象（原文）：Plugins are not installed, and a modal shows repeated 'Plugin load error' messages for each plugin when importing DSL files that contain plugins.
+报错原文：[GIN] 2026/01/03 - 15:37:03 200 557.369µs 172.18.0.2 GET
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30483
+
+编号：#30493
+问题：定时触发的工作流里，LLM 节点提示没有使用该模型的权限
+英文标题：LLM node returns "No permission to use this model" in Schedule-triggered workflow with Dify Managed Quota
+用户看到的现象（原文）：The LLM node fails with the following error message: No permission to use this model (As shown in the attached logs, the execution stops at the LLM node right after the schedule trigger and previous nodes).
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30493
+
+编号：#30558
+问题：添加重排序模型失败
+英文标题：add rerank model but failed
+用户看到的现象（原文）：when I add a reranker model using plugin "openAI-API-compatible"， there is “internal server error”. and the log of docker-api-1 shows: 2026-01-05 06:26:57.074 ERROR [Dummy-634] [app.py:875] - Exception on
+报错原文：File "/app/api/.venv/lib/python3.12/site-packages/flask_restful/__init__.py", line 489, in wrapper
+类型：Bug
+状态：已处理
+版本：1.2.0
+链接：https://github.com/langgenius/dify/issues/30558
+
+编号：#30602
+问题：会话变量接口返回 500
+英文标题：500 Error for `/apps/{app_id}/workflows/draft/conversation-variables` API
+用户看到的现象（原文）：Dify version latest Cloud or Self Hosted Cloud, Self Hosted (Source) Steps to reproduce Analysis Report on 500 Error for /apps/{app_id}/workflows/draft/conversation-variables API Problem Description When uploading a workflow via DSL, the backend API
+报错原文：When the API attempts to bulk insert workflow draft variables, the generated insertion records contain NULL for the id field. This violates the database’s
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/30602
+
+编号：#30693
+问题：聊天助手用 qwen3-vl-plus 识别不了图片
+英文标题：Chat Assistant qwen3-vl-plus model fails to recognize image content
+用户看到的现象（原文）：When using version 1.11.2, the Chat Assistant, Chatflow, and Agent all utilize Alibaba's qwen3-vl-plus model. While Chatflow and Agent can parse and process images correctly, the Chat Assistant is the only component that fails to recognize image content. What
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30693
+
+编号：#30696
+问题：LLM 节点里选不到知识检索节点的变量
+英文标题：LLM nodes do not have the variables of knowledge retrieval nodes.
+用户看到的现象（原文）：LLM nodes do not have the variables of knowledge retrieval nodes.
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/30696
+
+编号：#30762
+问题：从 1.7 升级到 1.10 后，旧的 Chatflow 都不能用了
+英文标题：After upgrading Dify from version 1.7 to 1.10, all chatflows created in the 1.7 version are no longer functional and throw a consistent error. This issue does not occur with new chatflows created in 1.10, only with legacy ones from 1.7.
+用户看到的现象（原文）：Legacy chatflows throw Conversation Not Exists error, and the API returns a URI path suggestion that does not resolve the issue (even testing /v1/chat-messages or /api/messages does not fix the conversation not exists error).
+类型：Bug
+状态：已处理
+版本：1.10.1 -> fix.1
+链接：https://github.com/langgenius/dify/issues/30762
+
+编号：#30771
+问题：多模态知识库里，图片检索不到，也显示不出来
+英文标题：Multimodal Knowledge Base: Image embeddings are not retrievable and images fail to render in search results
+用户看到的现象（原文）：1. Image-based search returns no results, even though image chunks exist in the Knowledge Base. 2. Text-based search returns some results, but: Images are shown as black squares (■) instead of actual images. Clicking an image result fails with the error:
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/30771
+
+编号：#30775
+问题：在“探索”里发消息时报错
+英文标题：An error occurs when sending messages in the Explore module.
+用户看到的现象（原文）：2 validation errors for ModelConfigEntity provider Input should be a valid string [type=string_type, input_value=None, input_type=NoneType] For further information visit model Input should be a valid string [type=string_type, input_value=None,
+类型：Bug
+状态：已处理
+版本：1.112
+链接：https://github.com/langgenius/dify/issues/30775
+
+编号：#30780
+问题：插件访问不了同一台机器上的服务
+英文标题：The plugin cannot access services on the same host, and even cannot access its own services.
+用户看到的现象（原文）：dify: night.domain.cn mcphub: smithy.domain.cn 1. The plugins in the dify service that I deployed myself cannot obtain the file content through the file URL.But I can download file when I open file's url in browse. 2. mcphub can't connect
+类型：Bug
+状态：已处理
+版本：v1.11.1
+链接：https://github.com/langgenius/dify/issues/30780
+
+编号：#30782
+问题：插件反复安装、一直超时，停不下来
+英文标题：My Microsoft and Volcengine plugins are stuck in an infinite installation loop and keep timing out, preventing me from using them. I tried updating Dify from version 1.6 to 1.11.2, but the issue persists.
+用户看到的现象（原文）：My Microsoft and Volcengine plugins are stuck in an infinite installation loop and keep timing out, preventing me from using them. I tried updating Dify from version 1.6 to 1.11.2, but the issue persists.
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30782
+
+编号：#30867
+问题：输入表单里的视频变量，提示必须是文件
+英文标题：video in input form must be a file
+用户看到的现象（原文）：I requested the workflow locally, but it resulted in an error.
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/30867
+
+编号：#30915
+问题：日志里的执行时间和实际时间不一致
+英文标题：The execution time tracked in the Dify log details does not match the actual time
+用户看到的现象（原文）：I have released a custom tool and printed the time consumed in the tool's method. The time consumed does not exceed 5 seconds, but in the dify log tracking, I often see execution times exceeding 20 seconds, and some even more than 30 seconds. Why is this? Or
+类型：Bug
+状态：已处理
+版本：1.9.2
+链接：https://github.com/langgenius/dify/issues/30915
+
+编号：#30973
+问题：调用 MCP 工具时，列表参数被错误转成字符串
+英文标题：[Bug] MCP Tool Call: List arguments are incorrectly serialized as stringified lists ("['val']") causing validation errors
+用户看到的现象（原文）：The tool execution fails with a validation error. The logs indicate that the list was converted to a string before being passed to the tool. LLM Generation (Correct in Dify logs): The LLM correctly generated a JSON list: "action_input": { "log_group_names": [
+报错原文：ToolError: Error executing tool execute_log_insights_query: 1 validation error for execute_log_insights_queryArguments
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/30973
+
+编号：#30978
+问题：点知识库的分段设置时报错
+英文标题：Error when clicking on segmentation settings in the knowledge base
+用户看到的现象（原文）：Error when clicking on segmentation settings in the knowledge base
+类型：Bug
+状态：已处理
+版本：1.11.3
+链接：https://github.com/langgenius/dify/issues/30978
+
+编号：#31016
+问题：看不到插件的运行日志
+英文标题：the plugin runtime log is not showing
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Logs generated by custom plugins fail to appear in docker compose logs – this issue is not reproducible in the test environment and only occurs in production runtime.
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/31016
+
+编号：#31025
+问题：使用 SeekDB 时，知识库提示找不到数据集
+英文标题：When I use SEEKDB, the knowledge base displays the error "Dataset not found"
+用户看到的现象（原文）：When I Set DB_TYPE to mysql, VECTOR_STORE to oceanbase,DB_HOST to seekdb,create a knowledge base, and then open the knowledge base to view details.
+类型：Bug
+状态：已处理
+版本：1.10.1-fix.1
+链接：https://github.com/langgenius/dify/issues/31025
+
+编号：#31059
+问题：用 FireCrawl 抓取网页，超过 100 页就不行
+英文标题：It's impossible to scrape more than 100 pages using FireCrawl
+用户看到的现象（原文）：Dify sent only 100 pages to the next stage (chunking stage).
+报错原文：2. Select FireCrawl as the data source (set the limit 100, for example, 500).
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31059
+
+编号：#31071
+问题：HTTP 节点提示“达到最大重试次数 0”，让人看不懂
+英文标题：Inaccurate error 'Reached maximum retries (0) for URL' confuses users in HTTP Request node
+用户看到的现象（原文）：Regardless of the number of retries, the number in the error message is always 0.
+报错原文：2. Configure the node to send a GET request to
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31071
+
+编号：#31084
+问题：升级到 1.11.4 后，启动时报错：Cannot read properties of undefined (reading 't')
+英文标题：Error on startup after v1.11.4 upgrade: Cannot read properties of undefined (reading 't')
+用户看到的现象（原文）：The web service fails to start properly. Although Next.js indicates "Ready in 783ms", it immediately throws an unhandled rejection error: TypeError: Cannot read properties of undefined (reading 't') at 26753 (.next/server/chunks/34797.js:11:9277) at
+报错原文：⨯ unhandledRejection: TypeError: Cannot read properties of undefined (reading 't')
+类型：Bug
+状态：已处理
+版本：v1.11.4
+链接：https://github.com/langgenius/dify/issues/31084
+
+编号：#31099
+问题：Agent 节点提示文件校验失败
+英文标题：Agent Node show `File validation failed for file` error
+用户看到的现象（原文）：The Agent Node show an error
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/31099
+
+编号：#31111
+问题：上传文件后，前端不显示机器人的回复，后台日志却是正常的
+英文标题：Frontend fails to display Bot text response after file upload (Image/TXT), while backend logs show complete generation
+用户看到的现象（原文）：The frontend interface remains unresponsive or shows no content, even though the backend has successfully generated the data.
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/31111
+
+编号：#31188
+问题：文档提取器提示链接缺少 http:// 或 https://
+英文标题：Dify Extractor Error: "Request URL is missing an 'http://' or 'https://' protocol.. Ensure the FILES_URL environment variable is set"
+用户看到的现象（原文）：I am running Dify in a local LAN environment (Docker Compose). When running the Knowledge Pipeline with the Dify Extractor node, I encounter the following error: Request URL is missing an ' or ' protocol.. Ensure the FILES_URL environment variable is set in
+报错原文：The backend container fails to connect to the host IP due to Docker networking/hairpinning issues (httpx.ConnectError), requiring complex network workarounds
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31188
+
+编号：#31216
+问题：同时上传两种类型的文件，文档提取器只处理了一个
+英文标题：Documents extractor can not handle second file when upload two type of files at same time
+用户看到的现象（原文）：when I upload two files with the different type (pptx & pdf) via api, the second file extracted failed in iteration. But it worked in preview and explore test. What the difference?
+类型：Bug
+状态：已处理
+版本：1.0.0
+链接：https://github.com/langgenius/dify/issues/31216
+
+编号：#31225
+问题：知识库更新文档后，检索到的还是旧内容
+英文标题：Knowledge Base serves old document version
+用户看到的现象（原文）：The old version still exists and is present in both Vector DB and Dify DB and can be navigated and retrieved by manually inputting it's old GUID
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/31225
+
+编号：#31232
+问题：用 Kubernetes 部署时，创建知识库提示 Name or service not known
+英文标题：Knowledge Base Creation Fails: "Name or service not known" Error in Kubernetes Helm Deployment
+用户看到的现象（原文）：Knowledge base creation fails with the following error: "Failed to execute code, which is likely a network issue, please check if the sandbox service is running. ( Error: [Errno -2] Name or service not known )"
+类型：Bug
+状态：已处理
+版本：1.11.3
+链接：https://github.com/langgenius/dify/issues/31232
+
+编号：#31253
+问题：工作流接口经常收不到结束事件
+英文标题：The workflow API often fails to return the message_end or workflow_finished data in the event data, and sometimes neither of them is returned.
+用户看到的现象（原文）：We invoke the Dify workflow API via our backend service, but we have encountered an occasional issue: the backend fails to receive the callback response containing the data {"event": "workflow_finished"}. The absence of this event triggers two critical
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/31253
+
+编号：#31303
+问题：1.11.4 版本配置 Ollama 失败
+英文标题：with 1.11.4 config ollama failed
+用户看到的现象（原文）：1. add ollama provider 2. config LLM and then with http 500 3. error log : api-1 2026-01-20 14:25:04.595 INFO [Dummy-89] [_client.py:1038] 84edfbc0213e53bc890fd4065646619f - HTTP Request: POST "HTTP/1.1 404 Not Found" api-1 2026-01-20 14:25:04.597 ERROR
+报错原文：api-1 2026-01-20 14:25:04.597 ERROR [Dummy-89] [base.py:305] 84edfbc0213e53bc890fd4065646619f - Error in stream response for plugin {'code': -500, 'message':
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31303
+
+编号：#31362
+问题：外部知识库接口返回的内容，和检索节点输出的不一致
+英文标题：The data returned by the external knowledge interface is inconsistent with the output of the knowledge retrieval node.
+用户看到的现象（原文）：When retrieving an external knowledge base in the workflow, the number of slices returned by the external knowledge base interface is inconsistent with the number of slices output by the knowledge retrieval node. The following is the data printed from the
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/31362
+
+编号：#31369
+问题：从工作空间移除成员后，后台任务报找不到租户
+英文标题：Removing member from workspace causes tenant not found errors in worker container
+用户看到的现象（原文）：All knowledge retrieval observations have disappeared, but the normal workflow observations are still present. In summary: Before updating to =1.11.2 and before removing a member from workspace there were knowledge retrieval observations being sent to
+报错原文：worker-1 2026-01-22 01:43:13.301 INFO [Dummy-5] [ops_trace_task.py:50] a59a267af5df5efa97a73817d829c420 - error:
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31369
+
+编号：#31396
+问题：工作流作为工具被调用时，看不到子工作流的执行日志
+英文标题：[Bug] Execution logs missing for Child Workflow when invoked as a Tool by a Parent Workflow
+用户看到的现象（原文）：Issue Description Describe the bug I am experiencing an issue where a specific Workflow (let's call it Child Workflow A ), when published as a Tool and invoked by another Workflow ( Parent Workflow B ), does not generate any execution logs or trace records in
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/31396
+
+编号：#31501
+问题：开启视觉和记忆后，图片存进记忆，首次回复变得很慢
+英文标题：Vision + Memory: Appending image messages to memory causes very long time_to_first_token (TTFT)
+用户看到的现象（原文）：The LLM node “data processing” shows image payloads included under files with base64 data:image..., and it appears this content is appended into memory/context for subsequent turns, leading to very long TTFT.
+类型：Bug
+状态：已处理
+版本：1.10.1
+链接：https://github.com/langgenius/dify/issues/31501
+
+编号：#31521
+问题：元数据过滤选时间类型时，选不了变量
+英文标题：In the workflow, when selecting the time type for custom metadata filtering, it's not possible to select a variable; only fixed values ​​can be entered.
+用户看到的现象（原文）：Dify version 1.11.4 Cloud or Self Hosted Self Hosted (Docker) Steps to reproduce ✔️ Expected Behavior Allow it to select variables in the same way as string types. ❌ Actual Behavior
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31521
+
+编号：#31603
+问题：Redis 提示连接数达到上限
+英文标题：redis.exceptions.ConnectionError: max number of clients reached
+用户看到的现象（原文）：1.The worker process fails with Redis connection errors: redis.exceptions.ConnectionError: max number of clients reached 2. Observe Redis connection errors in worker logs 2026-01-27 15:30:08,826.826 INFO [MainThread] [strategy.py:161] - Task
+报错原文：2026-01-27T15:30:09.568432362+08:00 2026-01-27 15:30:09,566.566 ERROR [Dummy-42993] [trace.py:267] - Task
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/31603
+
+编号：#31618
+问题：自己部署的版本，点发布没有反应
+英文标题：Publishing not working (self-hosted)
+用户看到的现象（原文）：Nothing happens. - No console output - No network requests - No logs in docker
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31618
+
+编号：#31619
+问题：用接口启动工作流时，本地文件参数报错
+英文标题：API request to start cloud workflow returns error with local_file upload as parameters
+用户看到的现象（原文）：This returns a HTTP 400 error with this message: { "code": "invalid_param", "message": "transfer_method is required in file mapping", "status": 400 }
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31619
+
+编号：#31621
+问题：JSON 输入字段设置结构后，请求出错
+英文标题：JSON input field with schema breaks requests
+用户看到的现象（原文）：Setting up a JSON input field with a schema breaks up the requests with a Pydantic error: "1 validation error for VariableEntity json_schema Input should be a valid dictionary [type=dict_type, input_value='{\n "type": "object",\n... "test_count"\n ]\n}',
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31621
+
+编号：#31652
+问题：LLM 节点开启视觉后，不能填图片链接变量
+英文标题：When the LLM node opens the visual options, it is unable to input the URL variable for public network access.
+用户看到的现象（原文）：As shown in the figure, after the LLM node enables the visual option, the image_url set in the code execution node does not appear. This address is a public network image address. I want the Qwen model to read this image for inspection. Currently, LLM cannot
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/31652
+
+编号：#31665
+问题：多个知识库的向量模型不同，提示必须设置重排序模型
+英文标题：The configured knowledge base list have different embedding model, please set reranking model - Error Message
+用户看到的现象（原文）：An error message appears stating that the model is incompatible, but we have verified that all procedures are correct.
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/31665
+
+编号：#31672
+问题：零宽空格不能再作为子分段的分隔符
+英文标题：Zero-width space as a child delimiter (ZWSP) does not work anymore
+用户看到的现象（原文）：zero-width space as a child delimiter is ignored
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31672
+
+编号：#31687
+问题：上传时提示 413，请求内容太大
+英文标题：Failed to load resource: the server responded with a status of 413 (Request Entity Too Large)
+用户看到的现象（原文）：Dify allows a default maximum file upload size of 50MB, but when I tried to upload a 31MB Excel file, I encountered an error stating "File too large" and the upload failed.
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31687
+
+编号：#31740
+问题：CPU 占用 100%
+英文标题：100% CPU utilization
+用户看到的现象（原文）：When using the Tongyi third-party plugin for speech-to-text, no audio input will make it stuck in an epoll loop with 100% CPU utilization. Our troubleshooting shows the problem doesn't lie with the third-party plugin, but with the underlying execution logic
+类型：Bug
+状态：已处理
+版本：1.11.1
+链接：https://github.com/langgenius/dify/issues/31740
+
+编号：#31741
+问题：知识库检索结果为空时，整个流程会中断
+英文标题：If the query returns an empty result when calling the knowledge base, the entire process will terminate.
+用户看到的现象（原文）：If the query returns an empty result when calling the knowledge base, the entire process will terminate.
+报错原文：api-1 2026-01-30 06:42:58.869 ERROR [Thread-8161 (_generate_worker)] [base.py:305] 229e2acf3bcf5ac5a9f2e37e9fe88e3d - Error in stream response for plugin
+类型：Bug
+状态：已处理
+版本：1.11.3
+链接：https://github.com/langgenius/dify/issues/31741
+
+编号：#31804
+问题：导入格式错误的 DSL 后，应用列表页崩溃
+英文标题：Malformed DSL Import Creates Broken App and Crashes `/apps` Page.
+用户看到的现象（原文）：1. The app is still imserted into the database despite the failure 2. The /apps page crashes when trying to list apps, making it completely inaccessible 3. The error occurs in workflow.py:360 in the walk_nodes() method
+报错原文：File "/home/rhys/nht1206/dify/api/services/app_dsl_service.py", line 525, in _create_or_update_app
+类型：Bug
+状态：已处理
+版本：1.12.0
+链接：https://github.com/langgenius/dify/issues/31804
+
+编号：#31845
+问题：Postgres 数据库的密码会定期被重置
+英文标题：Postgres database password changes periodically and will be reset
+用户看到的现象（原文）：When I use: docker exec a63199929260 psql -U postgres -c "ALTER USER postgres WITH PASSWORD 'difyai123456';" After setting the password for the database, it will appear periodically sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) FATAL: password
+报错原文：The issue of failed connection authentication.
+类型：Bug
+状态：已处理
+版本：1.3.1
+链接：https://github.com/langgenius/dify/issues/31845
+
+编号：#31888
+问题：聊天应用里，模型返回的图片不显示
+英文标题：Chat app vision responses not rendering - message_file event handler bug (regression from #22552)
+用户看到的现象（原文）：- ✅ AI generates a text response (confirmed via API logs and SSE events) - ✅ Image file is uploaded successfully (201 response from /console/api/files/upload ) - ✅ File is stored correctly in database and filesystem - ✅ File preview URL works when accessed
+类型：Bug
+状态：已处理
+版本：1.11.2, 1.11.4, hotf
+链接：https://github.com/langgenius/dify/issues/31888
+
+编号：#31908
+问题：隐藏的文件变量设了默认值，在对话里不生效
+英文标题：Hidden File Variable with Default Value Not Working in Conversation Interface & Question About File Path Exposure
+用户看到的现象（原文）："No file uploaded" error in conversation interface (default file not loaded). Uncertainty about file path exposure from user_input_form in /api/parameters response.
+类型：Bug
+状态：已处理
+版本：1.10.1->fix.1
+链接：https://github.com/langgenius/dify/issues/31908
+
+编号：#31927
+问题：HTTP 请求节点会改坏输入内容
+英文标题：HTTP Request corrupts input
+用户看到的现象（原文）：When you run this flow you can get an error in HTTP Request block because HTTP Request block somehow parses string from Code block and the resulting Processed Data becomes malformed: markdown { "request": "POST /some_method HTTP/1.1\r\nHost:
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/31927
+
+编号：#31951
+问题：用接口更新文档后，索引一直卡住，重试还会产生重复分段
+英文标题：[Bug] KB document update via API causes indexing to hang permanently, creates duplicate disabled chunks on retry
+用户看到的现象（原文）：- Indexing hangs at 0% and never progresses - After pause/resume: both old chunks (enabled) and new chunks (disabled) exist with identical content
+类型：Bug
+状态：已处理
+版本：v1.12.1
+链接：https://github.com/langgenius/dify/issues/31951
+
+编号：#31964
+问题：知识库元数据批量编辑不起作用
+英文标题：metadata batch edit doesn't work
+用户看到的现象（原文）：Nothing happened All the targeted document don't have metadata in its api property doc_metadata
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31964
+
+编号：#31997
+问题：部署后打开网页报错：Failed to construct 'URL': Invalid URL
+英文标题：安装部署后，访问localhost报错 错误信息TypeError: Failed to construct 'URL': Invalid URL
+用户看到的现象（原文）：Dify version 1.12 Cloud or Self Hosted Self Hosted (Docker) Steps to reproduce 访问localhost ✔️ Expected Behavior 能够正常登录访问使用 ❌ Actual Behavior
+类型：Bug
+状态：已处理
+版本：1.12
+链接：https://github.com/langgenius/dify/issues/31997
+
+编号：#32048
+问题：提示找不到插件（PluginNotFoundError: plugin not found）
+英文标题：[Bug] PluginNotFoundError: plugin not found
+用户看到的现象（原文）：1. Add custom tools in the tool, and the test call is succeed. 2. Add the agent node in the chatflow, and use this tool. The same question: [
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/32048
+
+编号：#32064
+问题：升级到 1.12.1 后，插件管理提示找不到安装记录
+英文标题：[Bug] v1.12.1 Regression: "record not found" in tool_installations during plugin management
+用户看到的现象（原文）：The API throws a record not found error despite the dify-plugin-daemon returning a 200 OK. It appears the migration to v1.12.1 either failed to sync existing tools into the tool_installations table or there is a mismatch in how the plugin_id is being queried
+报错原文：- The UI returns a 500 error or fails to load tool configurations.
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/32064
+
+编号：#32144
+问题：提示找不到 API 扩展
+英文标题：API-based Extension not found. Please check it again.
+用户看到的现象（原文）：Return an error: API-based Extension not found. Please check it again.
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/32144
+
+编号：#32157
+问题：生成摘要索引失败，数据库无法保存提示词内容
+英文标题：[Bug] Summary Index generation fails with psycopg2.ProgrammingError: can't adapt type 'TextPromptMessageContent'
+用户看到的现象（原文）：The worker process crashes during the database update step. It attempts to save a TextPromptMessageContent object list directly into a text column, causing a psycopg2 adapter error. Error Log: python worker-1 [parameters: {'summary_content':
+报错原文：worker-1 psycopg2.ProgrammingError: can't adapt type 'TextPromptMessageContent'
+类型：Bug
+状态：已处理
+版本：1.21.1
+链接：https://github.com/langgenius/dify/issues/32157
+
+编号：#32171
+问题：代码节点执行时间很长
+英文标题：Code node execution time is very long.
+用户看到的现象（原文）：The code execution time is excessively long and abnormal.
+报错原文：from requests import Response, RequestException
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/32171
+
+编号：#32172
+问题：API 密钥的复制按钮点了没用
+英文标题：The API secret key Copy button invalid
+用户看到的现象（原文）：The api secret key， copy button no use. And no response console ,no any requests happened.
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/32172
+
+编号：#32261
+问题：Agent 节点上传文件时，提示 JSON 不能序列化
+英文标题：Agent Node JSON Not Serializable Error File Upload
+用户看到的现象（原文）：Object of type File is not JSON serializable
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/32261
+
+编号：#32266
+问题：Agent 节点偶尔报错 key not found
+英文标题：Agent node intermittently fails with "key not found" PluginInvokeError (ValidationError)
+用户看到的现象（原文）：Agent node intermittently fails (~30% of requests) with error: PluginInvokeError: {"error_type":"ValidationError","message":"1 validation error for dict[str,any] Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='key not found',
+报错原文：Agent node in Chatflow intermittently fails with a PluginInvokeError . The error contains 'key not found' as an invalid JSON input.
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/32266
+
+编号：#32285
+问题：工作流工具放在循环里不能用
+英文标题：The workflow tool does not work inside a loop.
+用户看到的现象（原文）：It fails with an error: (psycopg2.errors.InvalidTextRepresentation) invalid input syntax for type uuid: "" LINE 3: WHERE accounts.id = ''::UUID ^ [SQL: SELECT accounts.id, accounts.name, accounts.email, accounts.password, accounts.password_salt,
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/32285
+
+编号：#32303
+问题：人工介入节点发的邮件，里面的链接打不开
+英文标题：The email link sent by the human in loop node cannot be opened
+用户看到的现象（原文）：The link received by the email is /form/cn1Ti9rKDQNAx1NGwuQ0MF99 Then add the dify homepage link in front of it and it won't open, as shown in the figure below：
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/32303
+
+编号：#32318
+问题：升级时数据库迁移失败
+英文标题：Database migration failed: (psycopg2.OperationalError)
+用户看到的现象（原文）：when deploy v1.13.0 use command docker compose -p dify up -d face the problem worker_beat-1 Database migration failed: (psycopg2.OperationalError) could not translate host name "db" to address: Temporary failure in name resolution worker_beat-1 worker_beat-1
+报错原文：worker-1 Database migration failed: (psycopg2.OperationalError) could not translate host name "db" to address: Temporary failure in name resolution
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/32318
+
+编号：#32564
+问题：重启 Docker 后数据丢失
+英文标题：after restarting docker data were lost
+用户看到的现象（原文）：When I modified the .env file and ran docker compose down followed by docker compose up -d , I found that all my data was lost. Is the docker problem?
+类型：Bug
+状态：已处理
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/32564
+
+编号：#32570
+问题：报错：'list' object has no attribute 'strip'
+英文标题：AttributeError: 'list' object has no attribute 'strip'
+用户看到的现象（原文）：plugin_daemon 2026-02-25 16:01:44.664 2026-02-25T08:01:44.663943045Z INFO dify-plugin-daemon middleware.go:83 trace_id=8bac1499ccf972e337525350680a380e tenant_id=dbda4737-3b3f-48a1-83e9-4a0f9a5c2ea0 HTTP request method=GET
+报错原文：api 2026-02-25 16:01:48.246 File "/app/api/core/app/task_pipeline/easy_ui_based_generate_task_pipeline.py", line 400, in _save_message
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/32570
+
+编号：#32574
+问题：Chatflow 回答里的知识库引用有问题
+英文标题：Chatflow Knowledge Base Reference Issue
+用户看到的现象（原文）：I noticed that in version v1.13.0, the knowledge base in Chatflow is unable to properly trigger the reference functionality in the LLM. When testing with version v1.12.1, the knowledge base references were successfully triggered as expected. Please find the
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/32574
+
+编号：#32608
+问题：工作流一直显示运行中
+英文标题：Workflow is always running
+用户看到的现象（原文）：Single node run is ok in workflow, but when click "test run", the workflow is always running.
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/32608
+
+编号：#32657
+问题：工作流作为工具时，输出的字符串数组在下一个节点里看不到
+英文标题：Output variable of the workflow as tool of type array[string] is not seen in next block
+用户看到的现象（原文）：Output variable of type array[string] is not shown in the next block at all! You can see it as output in tool block, but it's not seen in the next block
+报错原文：3. Add tool to another workflow (third screenshot). The output variable of type array[string] is seen in tool block
+类型：Bug
+状态：已处理
+版本：1.11.3
+链接：https://github.com/langgenius/dify/issues/32657
+
+编号：#32669
+问题：看不到对话历史
+英文标题：The conversation history is not visible
+用户看到的现象（原文）：Open the onversation history and see that no records can be made 2026-02-27 02:54:25.776 ERROR [MainThread] [app.py:875] 444d3ba0f2e5fb2ea599f7fb37dc06eb - Exception on /console/api/apps/2ae76087-ad00-434b-b59c-8b848049b416/chat-messages [GET] Traceback (most
+报错原文：File "/app/api/.venv/lib/python3.12/site-packages/flask_restx/api.py", line 404, in wrapper
+类型：Bug
+状态：已处理
+版本：1.14.0-rc1
+链接：https://github.com/langgenius/dify/issues/32669
+
+编号：#32693
+问题：Agent 节点调用 MCP 失败
+英文标题：agent mcp node fail
+用户看到的现象（原文）：I used an Agent node in the chatflow and connected it to an MCP service. It successfully retrieved the correct data in Round 2, but an extra Round 3 was triggered. As a result, I couldn't get the results from Round 2.
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/32693
+
+编号：#32708
+问题：外部知识库配置成功，工作流运行时却报错
+英文标题：External knowledge base configuration successful, workflow failure error reported
+用户看到的现象（原文）：The external knowledge base configuration and test were successful, and the chat assistant works normally, but workflow and chatflow both fail with error messages.
+类型：Bug
+状态：已处理
+版本：1.13
+链接：https://github.com/langgenius/dify/issues/32708
+
+编号：#32739
+问题：用户输入节点粘贴文件链接，提示链接无效
+英文标题：User input node: Error message when pasting file link - The file link is invalid.
+用户看到的现象（原文）：User input node: Error message when pasting file link - The file link is invalid.
+报错原文：/console/api/remote-files/upload 500 message：current_user must be an Account instance
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/32739
+
+编号：#32816
+问题：新建技能时界面报错，却留下一条打不开的记录
+英文标题：1.14.0-rc1: Skill creation fails on UI (CORS to api:5001) but creates a ghost record, leading to 500 FileNotFoundError upon editing
+用户看到的现象（原文）：The following is from my AI assistant： Description: In version 1.14.0-rc1 (Docker Compose deployment), creating a new Skill fails due to network/CORS errors on the frontend, but a database record is still created without rolling back. Because the physical
+报错原文：6. A 500 Internal Server Error occurs.
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/32816
+
+编号：#32845
+问题：用阻塞模式（blocking）调用 Chatflow 接口，没有返回结果
+英文标题：Invoking Chatflow service API with `response_mode` does not return
+用户看到的现象（原文）：The service api does not respond. The connection hangs and timeout.
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/32845
+
+编号：#32856
+问题：Chatflow 接口缺少 message_end 事件
+英文标题：MessageEnd event is missed in chatflow api
+用户看到的现象（原文）：without message end event
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/32856
+
+编号：#32867
+问题：Notion 的 MCP 工具用不了
+英文标题：Notion MCP's tools usage is failing
+用户看到的现象（原文）：Plugin not found. A query is performed to retrieve the plugin but is failing.
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/32867
+
+编号：#32891
+问题：输入内容被审查拦截后，流式连接没有断开
+英文标题：SSE Stream Fails to Terminate Upon Input Moderation Trigger
+用户看到的现象（原文）：When calling a workflow via a streaming API with content moderation enabled, if an input moderation rule is triggered, the message is still output, but the SSE stream fails to terminate and remains open until a timeout occurs.
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/32891
+
+编号：#32912
+问题：人工介入填完之后，流程不往下走
+英文标题：Human Input won't progress after answer
+用户看到的现象（原文）：Create a simple chatflow, without even using an LLM node Add the HITL node and connect to the action node to output as an answer what was written in the HITL node
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/32912
+
+编号：#33103
+问题：Chatflow 用标注回复后，内容已经输出，页面还在一直加载
+英文标题：Dify Chatflow Annotation Reply stuck in loading state after outputting response (v1.13.0)
+用户看到的现象（原文）：The annotation reply content is displayed correctly, but the stream does not seem to send an end signal. The interface remains stuck in the “generating” state indefinitely until manually stopped.
+类型：Bug
+状态：已处理
+版本：v1.13.0
+链接：https://github.com/langgenius/dify/issues/33103
+
+编号：#33122
+问题：Agent 用 Stability AI 生成图片时前端报错，图片其实已经生成
+英文标题：Agent with Stability AI integration throws client-side error on image generation, but images are created successfully (visible in logs)
+用户看到的现象（原文）：I created an agent that uses Stability AI. When I ask the agent to generate an image, the page shows the error: "Application error: a client-side exception has occurred while loading localhost." Opening the browser console reveals the error: "Uncaught
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/33122
+
+编号：#33128
+问题：视觉模型识别不了检索到的图片链接里的文字
+英文标题：The visual LLM cannot recognize the text in the retrieved image URL
+用户看到的现象（原文）：I built a knowledge base using Mineru and stored images in markdown format. When I posed a question that needed to be answered by parsing the image, the knowledge retrieval retrieved the URL of the corresponding image and passed it to my locally deployed
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/33128
+
+编号：#33130
+问题：知识检索的元数据过滤条件里，变量没有被替换
+英文标题：Variables not resolved in Metadata Filtering conditions in Knowledge Retrieval node
+用户看到的现象（原文）：No chunks are retrieved. Even if we can retrieve chunks in step 4, we can't retrieve any chunks in step 5.
+类型：Bug
+状态：已处理
+版本：1.13.0, `main`
+链接：https://github.com/langgenius/dify/issues/33130
+
+编号：#33145
+问题：离线环境里插件装不上
+英文标题：The plugin cannot be installed
+用户看到的现象（原文）：The plugin was not installed successfully.
+报错原文：failed to launch plugin: failed to install dependencies: failed to install dependencies: exit status 2, output: DEBUG uv 0.9.26 DEBUG Acquired shared lock for
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/33145
+
+编号：#33220
+问题：写入文件时 opendal 提示没有权限
+英文标题：opendal.exceptions.PermissionDenied: PermissionDenied (persistent) at write => permission denied
+用户看到的现象（原文）：HITL function is not response
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/33220
+
+编号：#33293
+问题：工作流工具不能把文件列表传给子工作流
+英文标题：Workflow tool fails to pass file-list / Array[File] to child workflow (`missing file_marker`) while the child workflow runs fine standalone
+用户看到的现象（原文）：When the parent workflow invokes the child workflow tool, the child input is effectively null / invalid and the invocation fails before its internal nodes run. Observed error: 1 validation error for FileMessage Value error, invalid FileMessage: missing
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/33293
+
+编号：#33369
+问题：对话日志一直不清理，越用越慢
+英文标题：Open-source Free Version: Conversation Logs Are Retained Indefinitely Causing Severe Performance Degradation
+用户看到的现象（原文）：The conversation logs of Dify have piled up like a mountain. As I'm using the open-source free version of Dify, it seemingly retains users' conversation logs indefinitely, which has caused the application to become extremely sluggish.I checked Dify's
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/33369
+
+编号：#33381
+问题：添加由工作流发布的 MCP 服务时，返回 503
+英文标题：Add MCP service exposed from workflow failed, 503 Service Unavailable
+用户看到的现象（原文）：Failed to connect to MCP server: code=503 message="Server error '503 Service Unavailable' for url '
+报错原文：Then the page says: Failed to connect to MCP server: code=503 message="Server error '503 Service Unavailable' for url '
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/33381
+
+编号：#33385
+问题：提示必须填写 metadata_model_config
+英文标题：The error "metadata_model_config is required for this method" still persists.
+用户看到的现象（原文）：Knowledge Retrieval node fails with metadata_model_config is required for this method even when metadata filtering is set to manual mode. After the fix in 33189, I pulled the latest code. I found that in manual mode, no error occurs when not entering the
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/33385
+
+编号：#33387
+问题：插件流式输出的 Markdown 没有正确显示
+英文标题：Markdown formatting not rendered correctly in chat output from custom plugin SSE streaming
+用户看到的现象（原文）：- Newlines within the block are not being rendered - the content appears as a single continuous line - The 问题解答 heading is not being rendered as a Markdown heading - it appears as plain text instead of a formatted heading - The Markdown formatting is
+类型：Bug
+状态：已处理
+版本：1.14.0-rc1
+链接：https://github.com/langgenius/dify/issues/33387
+
+编号：#33392
+问题：设置相同，知识库召回结果有时不一样
+英文标题：Under the same settings, sometimes the results of knowledge base recall may be inconsistent
+用户看到的现象（原文）：I use parent-child segmentation, and under the same settings, when I recall the knowledge base for testing, the results are inconsistent. Sometimes I can hit the correct sub paragraph, but sometimes I cannot. Strangely, I did not change any settings, and
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/33392
+
+编号：#33519
+问题：调用 MCP 服务时连接失败，返回 504
+英文标题：The MCP service returned by the invocation process release: Failed to connect to the MCP server: code=504 message="Server error '504 Gateway Timeout'"
+用户看到的现象（原文）：Failed to connect to MCP server: code=504 message="Server error '504 Gateway Timeout'
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/33519
+
+编号：#33592
+问题：环境变量 REDIS_MAX_CONNECTIONS 为空时报错
+英文标题：empty env variable REDIS_MAX_CONNECTIONS results in exception
+用户看到的现象（原文）：You will get exceptions and a non working server. Exception: py worker_beat-1 Traceback (most recent call last): worker_beat-1 File "/app/api/.venv/bin/flask", line 10, in worker_beat-1 sys.exit(main()) worker_beat-1 ^^^^^^ worker_beat-1 File
+报错原文：worker_beat-1 pydantic_core._pydantic_core.ValidationError: 1 validation error for DifyConfig
+类型：Bug
+状态：已处理
+版本：1.13.1
+链接：https://github.com/langgenius/dify/issues/33592
+
+编号：#33599
+问题：Chatflow 的问题分类器报错，或者总是分到第一类
+英文标题：in ChatFlow, Question Classifier throws error or defaults to "Class 1"
+用户看到的现象（原文）：Always choses Class 1 or throws the exception Run failed: could not find json block in the output. . Happens with old and newly created ChatFlows.
+报错原文：6. Goes to Class 1 or throws Run failed: could not find json block in the output.
+类型：Bug
+状态：已处理
+版本：1.13.1
+链接：https://github.com/langgenius/dify/issues/33599
+
+编号：#33607
+问题：经过人工介入节点后，会话变量被清空
+英文标题：Conversation Variables are cleared after passing through a Human Input node.
+用户看到的现象（原文）：I assign a value to the Conversation Variables before the Human Input node; however, after passing through the Human Input node once, the previously assigned value of this Conversation Variables is cleared, causing subsequent references to this Conversation
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/33607
+
+编号：#33613
+问题：提示 'end-user' 不是有效的用户角色（CreatorUserRole）
+英文标题：'end-user' is not a valid CreatorUserRole `dataset_queries.created_by_role stores "end-user" but backend expects "end_user", causing Knowledge Retrieval to fail`
+用户看到的现象（原文）：'end-user' is not a valid CreatorUserRole
+报错原文：The following SQL fixes the CreatorUserRole error:
+类型：Bug
+状态：已处理
+版本：1.13.1
+链接：https://github.com/langgenius/dify/issues/33613
+
+编号：#33709
+问题：自定义的 OpenAI 兼容向量模型，处理知识库时返回空结果
+英文标题：Custom OpenAI-Compatible Embedding Provider Returns Empty Results in Knowledge Base Processing
+用户看到的现象（原文）：I have integrated a custom embedding service that uses Tencent Cloud's signature protocol (TC3-HMAC-SHA256) into Dify by creating an OpenAI-compatible proxy endpoint. The goal was to use this custom embedding model within Dify's knowledge base feature. Steps
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/33709
+
+编号：#33716
+问题：升级之后，知识库检索不到内容
+英文标题：After the upgrade, the knowledge base can no longer be retrieved; urgent.
+用户看到的现象（原文）：After the upgrade, the knowledge base can no longer be retrieved; urgent. Query call with protocol GRPC search failed with message no such prop with name 'doc_type' found in class 'Vector_index_cbc5d5ad_d2d1_40d0_9ca4_0de483d137f5_Node' in the schema. Check
+类型：Bug
+状态：已处理
+版本：1.13.2
+链接：https://github.com/langgenius/dify/issues/33716
+
+编号：#33721
+问题：阻塞模式下接口返回的答案是空的，日志却显示成功
+英文标题：API blocking mode returns empty answer even though workflow execution succeeded in logs
+用户看到的现象（原文）：When invoking a workflow via Dify API with response_mode: "blocking", the returned JSON contains an empty answer field. However, the same workflow runs successfully when tested directly in the Dify Workbench, and the execution logs for the API request also
+类型：Bug
+状态：已处理
+版本：1.13.1
+链接：https://github.com/langgenius/dify/issues/33721
+
+编号：#33746
+问题：云端版所有工作流都不能运行，没有日志，立刻失败
+英文标题：[Bug][Cloud] All workflows completely non-functional — zero node execution, zero logs, instant failure (Pro account)
+用户看到的现象（原文）：- Every workflow in my workspace fails instantly - No node ever starts execution — the failure occurs before the first node - No log entries are recorded for any of these failed runs (the Log tab shows nothing) - No specific error message is displayed — just
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/33746
+
+编号：#33799
+问题：在工作流里给知识检索节点添加知识库时，页面崩溃
+英文标题：Application error when adding documents to Knowledge Base node in workflow editor (Cloud)
+用户看到的现象（原文）：The page crashes with the following error: Application error: a client-side exception has occurred while loading cloud.dify.ai (see the browser console for more information). Browser console shows: Failed to load resource: the server responded with a status
+报错原文：Uncaught TypeError: Cannot read properties of undefined (reading 'icon_type')
+类型：Bug
+状态：已处理
+版本：1.13.2
+链接：https://github.com/langgenius/dify/issues/33799
+
+编号：#33803
+问题：不能用 GitHub 账号登录
+英文标题：Can not log in with GitHub
+用户看到的现象（原文）：{ "code": "invalid_param", "message": "1 validation error for GitHubRawUserInfo\nemail\n Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n For further information visit "status": 400 }
+类型：Bug
+状态：已处理
+版本：1.13.2
+链接：https://github.com/langgenius/dify/issues/33803
+
+编号：#34078
+问题：迭代节点让整个系统明显变慢
+英文标题：Iteration node slows everything down by A LOT
+用户看到的现象（原文）：The same search takes 5 seconds when executed inside the iteration vs the 1.2 sec from outside
+类型：Bug
+状态：已处理
+版本：1.12.1
+链接：https://github.com/langgenius/dify/issues/34078
+
+编号：#34105
+问题：自定义工具的鉴权里不能填用户名
+英文标题：Can't provide Username in Authorization for Custom Tools
+用户看到的现象（原文）：There is no way to do this.
+类型：Bug
+状态：已处理
+版本：1.13.2
+链接：https://github.com/langgenius/dify/issues/34105
+
+编号：#34110
+问题：无法生成对话标题
+英文标题：Unable to generate dialogue title
+用户看到的现象（原文）：A new phenomenon has been observed: in Figure 1, the second question initially had a title, which disappeared and became empty after the title of the first question was generated.
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/34110
+
+编号：#34155
+问题：更新插件时报服务器内部错误
+英文标题：Internal Server Error while updating plugins
+用户看到的现象（原文）：Update plugins, some throws "Internal Server Error"
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/34155
+
+编号：#34230
+问题：不支持用加密方式连接 PostgreSQL
+英文标题：Doesnt Dify support postgresql encryption connect(hostssl connect )
+用户看到的现象（原文）：PostgreSQL refuse to connect cuz dify doesnt use encryption.
+报错原文：plugin_daemon-1 [error] failed to initialize database, got error failed to connect to host=xxx.xxx.xxx.xxx user=dify database=dify_plugin : server error
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/34230
+
+编号：#34343
+问题：变量聚合器点不了“聚合分组”开关
+英文标题：Variable Aggregator cannot click group swich
+用户看到的现象（原文）：when I click group swich in Variable Aggregator, browser no effect on the page and console get errors: 01r5kxao..h3o.js:48 Uncaught TypeError: Cannot read properties of undefined (reading 'groups') at 01r5kxao..h3o.js:48:176793 at Object.onCheckedChange
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/34343
+
+编号：#34348
+问题：提示磁盘空间不足（No space left on device）
+英文标题：No space left on device
+用户看到的现象（原文）：it shows an error: -500 no space left on device
+报错原文：When running a JavaScript code node in the workflow, it shows an error: -500 no space left on device
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/34348
+
+编号：#34400
+问题：循环里产生的变量，内部节点之间传不了
+英文标题：Variables generated in loop cannot be passed between internal nodes
+用户看到的现象（原文）：Inside the Loop node in Chatflow, when a node (such as HTTP Request) generates a variable (e.g., ), the next node in the same loop iteration cannot access or read this variable. The variable appears to be empty or undefined.body This only happens inside the
+类型：Bug
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/34400
+
+编号：#34409
+问题：一直内存溢出
+英文标题：Out of memory constantly
+用户看到的现象（原文）：The DiFy instance collapses and nothing can be done except reboot. General performance is very degraded.
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/34409
+
+编号：#34417
+问题：在迭代里往数组类型的会话变量追加内容，会丢数据
+英文标题：Items are lost when appending to an array-type conversation variable in the Iteration node
+用户看到的现象（原文）：However, starting from the second message, the number of items in the array decreases.
+类型：Bug
+状态：已处理
+版本：1.13.2 | 1.13.3
+链接：https://github.com/langgenius/dify/issues/34417
+
+编号：#34437
+问题：知识流水线用 MinerU 解析后，图片没有关联到分段
+英文标题：Knowledge Pipeline with MinerU + General Chunker stores Markdown image URLs in chunk text but does not create chunk attachments
+用户看到的现象（原文）：- The image URL is present in the chunk content. - The image URL is externally accessible. - The chunk attachment field is empty. - As a result, retrieval does not include image attachments for this chunk.
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/34437
+
+编号：#34446
+问题：调用 Agent 节点，没有输出结果
+英文标题：Calling an Agent node, no output result
+用户看到的现象（原文）：But in reality, there's no result at all.
+报错原文：2026-04-02 05:38:51,405 INFO [debug_logging.py:230] 09e269756e ================================================================================
+类型：Bug
+状态：已处理
+版本：1.9.1
+链接：https://github.com/langgenius/dify/issues/34446
+
+编号：#34480
+问题：断网环境下，文档提取器处理 PPTX 失败
+英文标题：Document Extractor node fails to process PPTX in air-gapped (offline) environments due to runtime spaCy model download
+用户看到的现象（原文）：When UNSTRUCTURED_API_URL is not configured, Dify attempts to download the spaCy model (en_core_web_sm) from GitHub at runtime on every fresh container start. This causes the Document Extractor node to fail completely in offline environments, making a core
+报错原文：worker 2026-04-02 20:25:29.518 2026-04-02 11:25:29.516 INFO [Dummy-7] [workflow_execute_task.py:261] 300b8f8ed2d95abbbbfef153317d96fb -
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/34480
+
+编号：#34511
+问题：并行模式运行节点时，提示不在应用上下文中
+英文标题："Working outside of application context" error when executing workflow nodes in Parallel Mode
+用户看到的现象（原文）：Actual BehaviorWhen parallel mode is enabled, the workflow run fails and throws the exact following error in the backend server logs: Working outside of application context. This typically means that you attempted to use functionality that needed the current
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/34511
+
+编号：#34588
+问题：升级到 1.13 后，知识检索节点经常返回空
+英文标题：Knowledge Retrieval node returns [] most of the time after v1.13.x update (HQ-HYBRID + reranker + metadata filter)
+用户看到的现象（原文）：The Knowledge Retrieval node returns [] (empty result) most of the time with STATUS: SUCCESS and 0 Tokens — no error is raised. The same query in the Retrieval Testing panel correctly returns chunks with high scores (0.85~0.99), confirming the knowledge base
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/34588
+
+编号：#34654
+问题：Agent 连续对话后，内容超过模型的上下文上限
+英文标题：Agent continuous dialogue input exceeds the model context limit
+用户看到的现象（原文）：1、Create an Agent, configure the prompt and tool list (there are many prompts and tools, as shown in the figure) 2、Ask questions continuously to make the agent respond. 3、After multiple rounds of conversation, the output speed gradually slows down. 4、Continue
+报错原文：{"args":{"description":"[models] Error: API request failed with status code 400: {\"error\":{\"message\":\"You passed 262145 input tokens and requested 0
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/34654
+
+编号：#34787
+问题：添加技能后，工作流不能运行，提示找不到文件
+英文标题：After adding skills, the workflow cannot run, and the backend API service reports "File not found". V1.14.0 Bug
+用户看到的现象（原文）：I created a standard workflow, then added a DOCX skill. The backend reported "file not found," and the workflow could not run. bash [2026-04-09 01:02:18 +0000] [73] [ERROR] Socket error processing request. Traceback (most recent call last): File
+报错原文：raise FileNotFoundError("File not found")
+类型：Bug
+状态：已处理
+版本：1.14.0-rc1
+链接：https://github.com/langgenius/dify/issues/34787
+
+编号：#34839
+问题：Notion 数据源不能配置 API 密钥
+英文标题：The data source Notion cannot be configured with an API key or OAuth client
+用户看到的现象（原文）：The result is that the API KEY for Notion cannot be configured, resulting in the inability to use the Notion data source because the configuration pop-up window is not displayed and cannot be configured
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/34839
+
+编号：#34882
+问题：并行迭代会挡住其他分支后面的节点
+英文标题：Chatflow: Parallel iteration node blocks downstream nodes in other concurrent branches
+用户看到的现象（原文）：Node 3 and Node 4 do not execute immediately after completion of Node 2 Instead, they are blocked until the Iteration node (Node 5) fully completes As a result: No early streaming output is returned The first meaningful response is delayed until ~120s This
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/34882
+
+编号：#34912
+问题：运行完了，聊天日志却一直显示加载中
+英文标题：The process has finished running, but I can't view the chat logs; it keeps showing "loading".
+用户看到的现象（原文）：The process has ended, but I can't see the conversation log; it keeps showing "loading."
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/34912
+
+编号：#35032
+问题：提示 File 类型不能转成 JSON
+英文标题：Object of type File is not JSON serializable
+用户看到的现象（原文）：When I use an agent to call a workflow tool (publishing the workflow as a tool) with an input parameter of files in a Chat-flow, it reports an error: Object of type File is not JSON serializable
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/35032
+
+编号：#35156
+问题：标签接口返回校验错误，数量字段类型不对
+英文标题：GET /v1/datasets/tags returns validation error: binding_count expects string but receives integer
+用户看到的现象（原文）：The endpoint returns a 400 error because the server's Pydantic validation expects binding_count to be a string, but the actual value returned from the backend is an integer.
+报错原文：When calling the GET /v1/datasets/tags endpoint, the API returns a 400 validation error indicating that the binding_count field in the response expects a
+类型：Bug
+状态：已处理
+版本：1.13.2
+链接：https://github.com/langgenius/dify/issues/35156
+
+编号：#35318
+问题：Confluence 数据源在 1.13.3 里完全不能用
+英文标题：Confluence data source doesn't work with Dify 1.13.3 at all
+用户看到的现象（原文）：The Confluence data source cannot show its configuration UI and it is not usable when creating knowledge.
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/35318
+
+编号：#35390
+问题：提示 CSRF 令牌缺失或无效，返回 401
+英文标题：{"code":"unauthorized","message":"CSRF token is missing or invalid.","status":401}
+用户看到的现象（原文）：I have problem with plugin authentication: "{"code":"unauthorized","message":"CSRF token is missing or invalid.","status":401}". Although that I am in admin section, everything is work well, but this message appears continuous. I try to restart plugin_daemon
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/35390
+
+编号：#35421
+问题：Langfuse 统计的 token 数不对
+英文标题：Langfuse token counting error
+用户看到的现象（原文）：I create an api-key on langfuse, and fill secret_key, public_key and host in dify page. The token input statistics only account for the system prompt and exclude user inputs.All token input statistics are identical.
+类型：Bug
+状态：已处理
+版本：1.13.2
+链接：https://github.com/langgenius/dify/issues/35421
+
+编号：#35473
+问题：知识库里的外部 API 弹窗被挡住
+英文标题：[Bug] External API modal blocked by z-index issue in Knowledge Base
+用户看到的现象（原文）：Bug Description The External API configuration modal in the Knowledge Base section is blocked by other UI elements due to incorrect z-index layering. When clicking "Setup OAuth Client" or "Add API Key", the dialog appears behind the current layout, making it
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/35473
+
+编号：#35486
+问题：添加 GPUStack 模型时，没有保存按钮
+英文标题：[Bug] Save button missing when adding LLM model type for GPUStack provider
+用户看到的现象（原文）：When selecting LLM model type, the Save button is missing, and the model cannot be saved.
+类型：Bug
+状态：已处理
+版本：1.13.3
+链接：https://github.com/langgenius/dify/issues/35486
+
+编号：#35544
+问题：工作流经常卡在大模型节点
+英文标题：Workflows often get stuck when reaching large model nodes.
+用户看到的现象（原文）：It has been stuck in a running state for a long time without any response.
+类型：Bug
+状态：已处理
+版本：1.8.1
+链接：https://github.com/langgenius/dify/issues/35544
+
+编号：#35807
+问题：克隆的 Agent 应用，看不到后来新增的自定义工具操作
+英文标题：Cloned agent app doesn't see Custom Tool operations added after the original was attached
+用户看到的现象（原文）：I'm running a self-hosted Dify 1.14 stack (docker-compose) and hit a confusing failure mode while cloning an agent-chat app. Putting it here in case it's useful or worth fixing. What happens I have a Custom Tool that was originally registered with one
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/35807
+
+编号：#35827
+问题：知识检索节点里，元数据过滤的下拉菜单被挡住，选不了条件
+英文标题：Bug: Filter operator dropdown is obscured by the parent panel
+类型：Bug
+状态：已处理
+版本：1.14.0
+链接：https://github.com/langgenius/dify/issues/35827
+
+编号：#35895
+问题：应用的最大并发数限制，在流式模式下不起作用
+英文标题：param "app_max_active_requests" doesn't restrict active request in streaming mode
+用户看到的现象（原文）：Requests starting from the third one onward will also be processed in parallel (up to the limit specified by CELERY_WORKER_AMOUNT etc)
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/35895
+
+编号：#36230
+问题：连接 Google Drive 等 MCP 服务时，不会弹出授权
+英文标题：MCP OAuth flow never triggers for servers that return 200 OK on initialize without auth (Google Drive MCP)
+用户看到的现象（原文）：No popup opens. The MCP server card immediately shows green "Authorized". Inspecting the DB row reveals authed=true but encrypted_credentials only contains client_information and code_verifier — no tokens . The first tool invocation from an agent fails with
+报错原文：Direct curl shows that Google's MCP server returns 200 OK on initialize even with a garbage Bearer (no 401 challenge — so Dify never enters its OAuth flow):
+类型：Bug
+状态：处理中
+版本：1.14.1
+链接：https://github.com/langgenius/dify/issues/36230
+
+编号：#36260
+问题：云端免费版，知识检索每次都返回空
+英文标题：[Cloud / Free tier] Knowledge Retrieval returns empty result for every query, across multiple embedding providers, file formats, and chunking configs
+用户看到的现象（原文）：Retrieval Testing returns no results. No chunks displayed, no error message. Knowledge Retrieval node in a chatflow returns: { "result": [] } with PROCESS DATA showing all-zero usage: { "usage": { "prompt_tokens": 0, "prompt_unit_price": "0.0",
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/36260
+
+编号：#36292
+问题：用接口拿不到工作流运行的对话历史
+英文标题：Cannot get conversation history for workflow runs via API
+用户看到的现象（原文）：After starting a conversation via official API, we can normally fetch user conversation history through API. But when running workflows on Dify workflow preview page, or accessing embedded workflows via iframe in third-party websites, we are unable to get the
+类型：Bug
+状态：已处理
+版本：1.13.0
+链接：https://github.com/langgenius/dify/issues/36292
+
+编号：#36937
+问题：重新上传已有文档时，旧的摘要索引没有清掉
+英文标题：Summary Index: data does not be cleared when upload an exists document
+用户看到的现象（原文）：Step: 1. Upload a file and turn on [Enable Summary]. Chunk summary is successful created. 2. Upload same file to same dataset. (From now, Summary setting is disappered) 3. Summary will not be regenrated at all. But summary data is still in database. (Vector
+类型：Bug
+状态：处理中
+版本：1.14.2
+链接：https://github.com/langgenius/dify/issues/36937
+
+编号：#38043
+问题：没登录的访客打开公开的网页应用，被跳转到登录页
+英文标题：[1.15.0] Accessing a published Web App redirects users to the Dify login page
+类型：Bug
+状态：已处理
+版本：1.15.0
+链接：https://github.com/langgenius/dify/issues/38043
+
+编号：#38476
+问题：触发器调试的报错信息里，变量没有显示出来
+英文标题：fix(api): use f-string for raise messages in trigger debug event selectors
+用户看到的现象（原文）：Error message renders as a Python tuple instead of a formatted string: ("Node data not found for node %s", "abc-123") This is the same bug pattern fixed yesterday in 37607 for resume_workflow_execution — raise ValueError("...%s...", var) passes multiple
+类型：Bug
+状态：已处理
+版本：1.15.0
+链接：https://github.com/langgenius/dify/issues/38476
+
+编号：#38492
+问题：升级到 1.15.0 后，偶尔连不上沙盒
+英文标题：Intermittent sandbox connection failure after Dify upgrade (1.10.1-fix.1 → 1.15.0)
+用户看到的现象（原文）：I am deploying in an offline docker compose environment, when upgrading the version from dify 1.10.1-fix.1 to 1.15.0, an error occurred, please guide me on how to resolve this? Dify will appear in version 1.10, but the probability of its occurrence is very
+报错原文：worker-1 2026-07-06 07:44:56.129 ERROR [GraphDispatcher] [error_handler.py:104] - Node 1782289548987 failed with ABORT strategy: Failed to execute code, which
+类型：Bug
+状态：处理中
+版本：1.15.0
+链接：https://github.com/langgenius/dify/issues/38492
+
+编号：#38537
+问题：删除知识库后，向量数据还留着
+英文标题：Deleting a dataset leaves an orphaned vector collection when `doc_form` or `indexing_technique` is empty (vector DB never cleaned up)
+用户看到的现象（原文）：The datasets row is removed, but the corresponding Qdrant collection is never deleted and becomes an orphan. The deletion handler short-circuits before dispatching the cleanup task, and there is no retry/reconcile path, so the orphan is permanent.
+报错原文：Because delete_dataset has already committed the deletion of the datasets row ( db.session.delete(dataset) + commit ) before the async task runs, a failed
+类型：Bug
+状态：处理中
+版本：v1.15.0
+链接：https://github.com/langgenius/dify/issues/38537
+
+编号：#38553
+问题：使用 MySQL 时，消息时间差 8 小时
+英文标题：Timezone inconsistency in message/conversation timestamps leads to 8-hour discrepancy on MySQL
+用户看到的现象（原文）：I’m using MySQL (set to CST). After starting a conversation, I checked the DB and found the update times were off by 8 hours. I know through the code that when creating messages and conversations, dify use the DB’s default time via
+类型：Bug
+状态：已处理
+版本：1.15.0
+链接：https://github.com/langgenius/dify/issues/38553
+
+编号：#38824
+问题：人工介入之后，流程跑完了，前端却看不到最后的回复
+英文标题：In dify1.15.0 version, when two Human Input nodes are used, the output content is abnormal
+用户看到的现象（原文）：The Answer node seems to have output content, but it is not displayed on the UI interface:
+类型：Bug
+状态：已处理
+版本：1.15.0
+链接：https://github.com/langgenius/dify/issues/38824
+
+编号：#38867
+问题：回复节点放在迭代里不起作用
+英文标题：Answer Node not work in iteration (Also missing "message" event in SSE response )
+用户看到的现象（原文）：look like the flow just ignored the answer node and "message" event is missing(see my chatflow events which has answer node in iteration)
+类型：Bug
+状态：已处理
+版本：1.16.0-rc1
+链接：https://github.com/langgenius/dify/issues/38867
+
+编号：#39431
+问题：Agent 用 qwen-long 解析 Excel 后，文件不见了
+英文标题：After using qwen long to upload and parse Excel files in the agent, the file disappeared and was not passed to the interface. The files parameter was empty
+用户看到的现象（原文）：Dify version 1.15.0 Cloud or Self Hosted Cloud Steps to reproduce where my excel file? ✔️ Expected Behavior I will upload the Excel file and send it to the model for analysis, and then the results will be displayed ❌ Actual Behavior
+类型：Bug
+状态：处理中
+版本：1.15.0
+链接：https://github.com/langgenius/dify/issues/39431
+
+编号：#39434
+问题：语音播放失败，返回的音频格式和声明的不一致
+英文标题：TTS audio fails to play in browser due to Content-Type mismatch (WAV data served as audio/mpeg)
+用户看到的现象（原文）：TTS audio fails to play in the browser. The browser console shows the following error: Chrome : Uncaught (in promise) NotSupportedError: Failed to load because no supported source was found. Edge : Uncaught (in promise) NotSupportedError: Failed to load
+报错原文：Uncaught DOMException: MediaSource.addSourceBuffer: Type not supported in MediaSource
+类型：Bug
+状态：处理中
+版本：1.15.0
+链接：https://github.com/langgenius/dify/issues/39434
+
+编号：#39448
+问题：人工介入后继续运行，网页应用又把整个流程重跑一遍，然后被停止
+英文标题：Web-app/Console HITL (human-input) workflow resume aborts with "stopped by user" after confirm — SSE relay not re-established on resume (1.16.0)
+类型：Bug
+状态：已处理
+版本：1.16.0
+链接：https://github.com/langgenius/dify/issues/39448
+
+编号：#39592
+问题：分段设置里不能填最大长度和重叠长度
+英文标题：In this mode, it’s not possible to set the maximum segment length or segment overlap length.
+用户看到的现象（原文）：Both input fields are completely unresponsive. Mouse clicks have no effect. I cannot modify the default values .
+类型：Bug
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/39592
+
+编号：#39645
+问题：互斥分支的结束节点不能使用相同的输出变量名
+英文标题：Something not right in the end node of the workflow
+用户看到的现象（原文）：Different end node can t set fields with different name.
+类型：Bug
+状态：处理中
+版本：1.16.0
+链接：https://github.com/langgenius/dify/issues/39645
+
+编号：#40007
+问题：调用 Dify 发布的 MCP 服务返回 -32603 内部错误
+英文标题：Dify Cloud MCP Server returns -32603 Internal Server Error when called from n8n MCP Client
+用户看到的现象（原文）：Every Dify Cloud MCP Server immediately returns the following error when called from an n8n MCP Client: text MCP error -32603: Internal server error: Can't operate on closed transaction inside context manager. Please complete the context manager before
+报错原文：Every Dify Cloud MCP server returns the following error:
+类型：Bug
+状态：已处理
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/40007
+
+编号：#40603
+问题：代码执行节点出现异常
+英文标题：Code execution node exception.
+用户看到的现象（原文）：Code execution node exception: Failed to execute code, which is likely a network issue, please check if the sandbox service is running. ( Error: Failed to execute code, got status code 502, please check if the sandbox service is running )
+类型：Bug
+状态：处理中
+版本：1.11.2
+链接：https://github.com/langgenius/dify/issues/40603
+
+编号：#40720
+问题：旧版浏览器打开页面报错，WebAssembly 文件太大不能在主线程编译
+英文标题：Chatflow cannot be published or prompt 'Syncing data, just a few seconds' notification
+用户看到的现象（原文）：Editing a chatflow in an older browser results in a console WASM error and prevents publishing. In a newer browser, the 'Syncing data, just a few seconds' prompt blocks the interface, disabling all interactions.
+报错原文：- Older Browser UA : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36
+类型：Bug
+状态：处理中
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/40720
+
+编号：#40733
+问题：新建 Agent 时提示找不到配置版本
+英文标题：Creating a new Agent toasts "Agent config version not found" for a missing build-draft
+用户看到的现象（原文）：The API returns 404 Agent config version not found because the new agent has no DEBUG_BUILD row. The UI toasts that 404 as a version error (Flask-RESTX also appends "did you mean ...").
+类型：Bug
+状态：处理中
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/40733
+
+编号：#40761
+问题：新版 Agent 里，打不开对话详情日志
+英文标题：[Bug] Cannot open the conversation detail log in the new Agent
+用户看到的现象（原文）：Nothing happens when clicking the icon — the click has no effect, and no dialog or error message appears.
+类型：Bug
+状态：处理中
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/40761
+
+编号：#40907
+问题：模型声明支持结构化输出，插件却没实现，结果被悄悄丢掉
+英文标题：Structured output silently dropped when a model declares the feature but its plugin does not implement it
+用户看到的现象（原文）：The schema is applied by neither the native path nor the prompt fallback, and no warning appears in the editor. The request completes with HTTP 200 and returns unconstrained content. Two related causes.
+类型：Bug
+状态：处理中
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/40907
+
+编号：#40985
+问题：知识流水线设置凭证时，提示供应商没有凭证格式
+英文标题：[Bug] "does not have provider_credential_schema" in knowledge pipeline credential setup
+用户看到的现象（原文）：1. Use the OpenAI API Compatible plugin and configure custom model endpoints; the API key has already been configured. 2. Edit a Knowledge Pipeline and select the custom models; it still shows "Configuration required." 3. Go to the API key authorization
+报错原文：api-1 2026-08-20 01:32:15.136 ERROR [Dummy-429] [external_api.py:92] 20e8ce3cf6d75e25b6610794d8f0930f - value_error in request handler
+类型：Bug
+状态：处理中
+版本：1.16.0
+链接：https://github.com/langgenius/dify/issues/40985
+
+编号：#41169
+问题：工作流页面传文件的方式和外部接口不一致
+英文标题：The file transfer logic in the workflow orchestration page is inconsistent with that of external API calls.
+用户看到的现象（原文）：The model cannot access the image and therefore fails to parse it, but it works fine when test-run within the workflow orchestration page.
+类型：Bug
+状态：已处理
+版本：1.16.1
+链接：https://github.com/langgenius/dify/issues/41169
+
+编号：#41558
+问题：工作流输出缺少 </think> 结束标记
+英文标题：Workflow miss </think>
+用户看到的现象（原文）：when it comes to tool call, the workflow forgot to add the , and the reply came into thinking in the html the following is what i met, you can see there is no before the second , and my user cannot see reply because all reply is in thinking. prefill
+类型：Bug
+状态：已处理
+版本：1.17
+链接：https://github.com/langgenius/dify/issues/41558
+
+编号：#41624
+问题：只部署一个 API 时，重启期间会短暂返回 502
+英文标题：Single Dify API Replica Exposes Transient HTTP 502 Responses During Restart
+用户看到的现象（原文）：The deployment was tested with one API replica. - In all 3/3 valid container-kill trials, multiple HTTP 502 responses were observed, followed by HTTP 200 recovery. - In the pod-kill trials, 2/3 trials observed transient failures. One trial ended as
+报错原文：6. Record the HTTP status codes and verify recovery after the replacement.
+类型：Bug
+状态：已处理
+版本：1.17.0
+链接：https://github.com/langgenius/dify/issues/41624
+
+编号：#41675
+问题：插件服务重启时，返回 400 参数错误
+英文标题：Plugin daemon restart is exposed as HTTP 400 invalid_param
+用户看到的现象（原文）：During the restart window, the valid Chatflow request returns responses such as: text HTTP 400 error code: invalid_param After the plugin daemon and its plugin runtime recover, the same request returns HTTP 200 with a valid Chatflow response. Observed across
+报错原文：If the request is valid and the plugin daemon is temporarily unavailable, Dify should return a documented service-availability or dependency error, such as
+类型：Bug
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/41675
+
+编号：#42194
+问题：嵌入的聊天窗口反复请求已经不存在的对话，一直 404
+英文标题：Stale conversation_id still causes infinite 404 loop on v1.17.1; 1.17.0's ENABLE_CONVERSATION_CLEANUP_TASK makes it more frequent
+类型：Bug
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/42194
+
+编号：#42230
+问题：删除模型时报错
+英文标题：i met an error when i try to delete a model.
+用户看到的现象（原文）：[{"type":"missing","loc":["model"],"msg":"Field required","input":{},"url":" required","input":{},"url":" class="flex shrink-0 items-center justify-center rounded-md p-0.5"
+类型：Bug
+状态：已处理
+版本：1.17
+链接：https://github.com/langgenius/dify/issues/42230
+
+编号：#42453
+问题：Exa 的 MCP 服务里工具标题为空，导致接入失败
+英文标题：Exa MCP server returns `title: null` for tools, breaking Dify's MCP integration
+用户看到的现象（原文）：Observed Behavior Dify's registration fails with: text [{"type":"missing","loc":["provider_id"],"msg":"Field required","input":{},"url":" A row is persisted in tool_mcp_providers, but it contains Dify-injected null fields: json { "name": "web_search_exa",
+类型：Bug
+状态：已处理
+版本：1.17.0 Plugin daemon
+链接：https://github.com/langgenius/dify/issues/42453
+
+编号：#42889
+问题：Agent 读取超过 8 KB 的技能时，中间内容被截掉
+英文标题：Agent V2: skills larger than 8 KB are silently truncated in the middle when the agent reads them via the shell
+用户看到的现象（原文）：The agent gets the first and last 4 KB of SKILL.md. The section in between is missing, and all that marks it is one line in the tool output. We saw both outcomes in two runs of the same skill: - In one run the agent noticed the marker and re-read the missing
+类型：Bug
+状态：已处理
+版本：1.17.1
+链接：https://github.com/langgenius/dify/issues/42889
+
+编号：#43084
+问题：分页获取会话变量时，创建时间相同的会漏掉
+英文标题：Service API conversation variables pagination skips items when variables share the same created_at
+用户看到的现象（原文）：Page 2 returns {"data": [], "has_more": false}. 2 of the 3 variables can never be fetched with paging. The variable shown on page 1 can change between requests.
+报错原文：- AdvancedChatAppRunner._create_all_conversation_variables ( api/core/app/apps/advanced_chat/app_runner.py:450 ) inserts all variables of a new conversation
+类型：Bug
+状态：已处理
+版本：1.17.1
+链接：https://github.com/langgenius/dify/issues/43084
+
+编号：#44722
+问题：并行迭代里有一项返回的是 JSON 结构定义本身，却显示成功
+英文标题：[Bug] Parallel iteration returns the JSON Schema itself for one item while the run still reports SUCCESS (Dify Cloud + deepseek-flash, follow-up to #44080)
+用户看到的现象（原文）：In the 2026-10-20 08:30:03 run, 1 of 5 parallel iteration items returned the JSON Schema literal as its structured output, while the run still reported SUCCESS. The same input on a single-platform run (2026-10-24) is normal, so the platform name itself is not
+报错原文：- 迭代 : SUCCESS, 30.064 s, 31,519 tokens.
+类型：Bug
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/44722
+
+编号：#45251
+问题：日志里看不到每个节点的执行过程了
+英文标题：[Bug]: Agent/Chatflow logs no longer show node-level trace (workflow, knowledge retrieval, tool calls) under each message in Logs
+用户看到的现象（原文）：This trace/details section is no longer available in the UI (it appears to be hidden or removed from the frontend). Only the message text is shown, with no way to know which workflow, knowledge retrieval, or tool the answer came from. This information is
+类型：Bug
+状态：处理中
+版本：1.18.0
+链接：https://github.com/langgenius/dify/issues/45251
+
+编号：#45975
+问题：用 Weaviate 时，父子检索的数量远少于设定的 Top K
+英文标题：[1.15.0][Weaviate] Parent-child retrieval returns 13 at Top K 50; active-document prefilter improves results (related #40457)
+用户看到的现象（原文）：Dify version 1.15.0 Cloud or Self Hosted Self Hosted (Docker) Steps to reproduce Environment and scope - Self-hosted Docker, Dify 1.15.0. Existing installation has local configuration/customizations; the exact running container source/image digest has not
+类型：Bug
+状态：处理中
+版本：1.15.0
+链接：https://github.com/langgenius/dify/issues/45975
+
+编号：#46584
+问题：摘要和原文同时命中时，各占一个检索名额
+英文标题：[Bug] Summary and original chunk hits consume separate Top K slots before chunk deduplication (1.19.0)
+用户看到的现象（原文）：With Summary Index enabled, Top K is applied to raw index records before summary hits are mapped back to original chunks. Duplicate summary/original hits are then merged, and the unused slots are not refilled. A server-side diagnostic on Dify 1.19.0
+类型：Bug
+状态：处理中
+版本：1.19.0
+链接：https://github.com/langgenius/dify/issues/46584
+
+编号：#47224
+问题：新版 Agent 里，MCP 请求头中的变量没有被替换
+英文标题：Dynamic MCP HTTP headers are not resolved in Agent V2, but work in legacy Agent (v1.20.0)
+用户看到的现象（原文）：Dynamic MCP HTTP headers are not resolved in Agent V2, but work in legacy Agent (v1.20.0)
+类型：Bug
+状态：处理中
+版本：1.20.0
+链接：https://github.com/langgenius/dify/issues/47224
+
+编号：#32031
+问题：希望聊天里的图片链接直接显示成图片
+英文标题：Chat UI: render image URLs/attachments inline (e.g. QR code) instead of plain link
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Scenario I built a Dify chatbot workflow that generates a QR code for an activity. The workflow returns a public HTTPS URL pointing to a PNG (QR code image). In the chat
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/32031
+
+编号：#32453
+问题：希望循环里可以使用人工介入节点
+英文标题：Support Human Input Nodes Inside Loop Nodes
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Summary Enable Human Input nodes to be placed inside Loop nodes and properly pause workflow execution, allowing for interactive multi-iteration workflows. Current
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/32453
+
+编号：#34315
+问题：希望工作流用量分开统计输入和输出 token
+英文标题：Workflow usage should track input/output tokens separately
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. With Chatflow apps we can get usage metadata which contains input tokens ( prompt_tokens field) and output tokens ( completion_tokens field), as well as total tokens (
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/34315
+
+编号：#36395
+问题：希望可以编辑已发送的消息，并重新生成回答
+英文标题：Add support for editing user messages and regenerating responses in Advanced Chat App API
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. I am developing a custom UI and API integration around Dify Advanced Chat Apps because I require additional customization and access control capabilities beyond the
+类型：新需求
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/36395
+
+编号：#38168
+问题：希望知识库能批量同步 Notion 和网站文档
+英文标题：feat: add batch sync for Notion and Website documents in knowledge base
+用户看到的现象（原文）：Story / Challenge When a knowledge base is populated from Notion or Website (web crawl) sources, individual documents can be re-synced from their source via the per-document action menu. However, there is no way to sync multiple documents at once, nor a way
+类型：新需求
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/38168
+
+编号：#40575
+问题：希望开始节点支持多选框
+英文标题：Add Multi-select / Checkbox Group Input to Start Node User Input
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Expectation of the new feature Dify's Start Node User Input currently provides input types such as text, number, select, and file, but does not provide a native
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/40575
+
+编号：#31118
+问题：希望 LLM 节点支持备用模型列表
+英文标题：[Feature] LLM node support model list fallback
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. In the actual usage, llm node will access llm provider and get the response. But provider sometime have flow limit or exception, in development we often config the
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/31118
+
+编号：#31674
+问题：希望网页应用的日志可以导出
+英文标题：Lack of log export functionality makes monitoring useless for Web App
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. It is incredibly frustrating that conversation logs created via the Web App are visible in the UI but impossible to export. The current API only allows for fetching logs
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/31674
+
+编号：#35653
+问题：希望统计模型的缓存用量
+英文标题：Add LLM Cache statistics
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. I want to know if I have use llm cache. It is import to optimize the cost saving and performance through adjust the structure of the prompt and tool use 2. Additional
+类型：新需求
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/35653
+
+编号：#32295
+问题：希望嵌入聊天框可以设置回车是发送还是换行
+英文标题：Feature request: Configurable Enter/Shift+Enter behavior in embedded chat input
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. We are embedding Dify Chat (Cloud) into a customer website for end users in Japan. Currently, the chat input behavior is "Enter = send", which frequently causes
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/32295
+
+编号：#31176
+问题：希望双指拖动可以移动画布
+英文标题：Using two-finger drag should allow for moving the canvas position
+用户看到的现象（原文）：Dify version 1.11.4 Cloud or Self Hosted Cloud Steps to reproduce . ✔️ Expected Behavior like ❌ Actual Behavior
+类型：新需求
+状态：已处理
+版本：1.11.4
+链接：https://github.com/langgenius/dify/issues/31176
+
+编号：#32868
+问题：希望把应用描述展示给使用者
+英文标题：Make the Description set in the chat app visible to users on the app screen.
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. In chat apps, we can specify the "web app Name," "web app Description," "Copyright," and "Custom Disclaimer," but among these, the "web app Description" is currently not
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/32868
+
+编号：#31613
+问题：希望公开的聊天机器人可以要求用户先登录
+英文标题：Require User Authentication Before Accessing Public Chatbot
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Description After an admin sets up a chatbot and publishes it, the chatbot can be accessed by anyone via the public URL or iframe without authentication. Problem /
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/31613
+
+编号：#31409
+问题：希望 API 密钥可以只开放某个知识库
+英文标题：[Feature] Dataset-scoped API Keys for Fine-grained Access Control
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Summary Currently, Dataset API Keys are scoped at the tenant level , not bound to specific datasets. This creates several security and usability concerns: Security Issues
+报错原文：- Strict binding : Dataset-scoped keys can ONLY operate on their bound dataset; accessing other datasets returns 403
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/31409
+
+编号：#36745
+问题：希望节点支持按条件重试
+英文标题：Could a conditional retry feature be added to the workflow nodes?
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Add a conditional retry feature to workflow nodes. For example, allow writing custom functions to decide whether to retry. This could be used to check whether the output
+类型：新需求
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/36745
+
+编号：#43848
+问题：希望按是否可用筛选知识库
+英文标题：[Feature Request] Filter knowledge bases by availability status
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. The Knowledge list can contain both available and unavailable knowledge bases. Unavailable knowledge bases are already shown as dimmed cards with an Unavailable badge,
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/43848
+
+编号：#38015
+问题：希望导入 Notion 时，页面列表支持分页
+英文标题：[Notion Integration] Support paginated page listing in Knowledge Base import
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. When importing Notion pages into a Knowledge Base, the page selector fetches all pages at once before returning any results. For large Notion workspaces, this causes a
+报错原文：Observed latency: ~60 s for a workspace with ~4,500 pages.
+类型：新需求
+状态：处理中
+链接：https://github.com/langgenius/dify/issues/38015
+
+编号：#33806
+问题：希望问题分类器的类别可以自己命名
+英文标题：Customizable Class Name/Title in Question Classifier
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Currently, when utilizing the "Question Classifier" node in Dify, the interface displays classification categories with generic labels such as "CLASS 1" and "CLASS 2", as
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/33806
+
+编号：#31886
+问题：希望按评价筛选聊天日志
+英文标题：filter chatflow logs for ratings
+用户看到的现象（原文）：1. Is this request related to a challenge you're experiencing? Tell me about your story. Users and operators can rate answers and enter comments for those ratings. When using a chatflow for a few weeks, it is almost impossible to find chats with ratings due
+类型：新需求
+状态：已处理
+链接：https://github.com/langgenius/dify/issues/31886

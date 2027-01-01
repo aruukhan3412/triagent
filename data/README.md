@@ -2,12 +2,12 @@
 
 | 知识库 | 内容 | 文件 |
 | --- | --- | --- |
-| 历史问题 | 325 条 Dify 公开问题，整理为编号、中文描述、英文标题、类型、状态、版本和链接 | [issues-1.txt](issues-1.txt)（60 条）、[issues-2.txt](issues-2.txt)（265 条） |
+| 历史问题 | 325 条 Dify 公开问题，整理为编号、中文描述、英文标题、现象原文、报错原文、类型、状态、版本和链接 | [issues.txt](issues.txt) |
 | 帮助文档 | 27 页 Dify 官方文档 | 版权归 Dify 所有，这里只列出链接 |
 
-历史问题来自 [langgenius/dify](https://github.com/langgenius/dify/issues)，中文描述由 AI 辅助整理，以原链接内容为准。
+历史问题来自 [langgenius/dify](https://github.com/langgenius/dify/issues)，中文描述由 AI 辅助整理，现象和报错摘自原文，以原链接内容为准。325 条中有 310 条补充了现象或报错，其余仍以标题和说明为主。
 
-两份历史问题上传到同一个知识库，以空行（`\n\n`）分段，每条问题为一段。嵌入模型为 `text-embedding-3-small`。
+历史问题以空行（`\n\n`）分段，每条问题为一段。嵌入模型为 `text-embedding-3-small`。
 
 ## 帮助文档页面
 
