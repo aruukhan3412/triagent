@@ -1,0 +1,1586 @@
+app:
+  description: 线上问题智能分诊：判断类型、查找重复、补全信息，并推荐处理团队
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  icon_type: emoji
+  mode: advanced-chat
+  name: Triagent
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/openai:1.4.0@7b3711ad6f8b08973adb54d20c90770d747c29336eb541c62b3107fce634a680
+    version: null
+kind: app
+site:
+  chat_color_theme: null
+  chat_color_theme_inverted: false
+  copyright: null
+  custom_disclaimer: ''
+  default_language: en-US
+  description: null
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  icon_type: emoji
+  input_placeholder: null
+  privacy_policy: null
+  show_workflow_steps: true
+  title: Triagent
+  use_icon_as_answer_icon: false
+version: 0.7.0
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      fileUploadConfig:
+        attachment_image_file_size_limit: 2
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        file_upload_limit: 50
+        image_file_batch_limit: 10
+        image_file_size_limit: 10
+        knowledge_file_size_limit: 15
+        single_chunk_attachment_limit: 10
+        skill_file_size_limit: 50
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 3
+    opening_statement: ''
+    retriever_resource:
+      enabled: false
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: llm
+      id: 1798558054787-source-llm-target
+      source: '1798558054787'
+      sourceHandle: source
+      target: llm
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: knowledge-retrieval
+      id: 1798558608396-1-1798558054787-target
+      source: '1798558608396'
+      sourceHandle: '1'
+      target: '1798558054787'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: llm
+      id: 1798558608396-a2f1454e-777e-4e1c-be9e-415a54d694a3-1798558896999-target
+      source: '1798558608396'
+      sourceHandle: a2f1454e-777e-4e1c-be9e-415a54d694a3
+      target: '1798558896999'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1798558896999-source-1798559001311-target
+      source: '1798558896999'
+      sourceHandle: source
+      target: '1798559001311'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: start
+        targetType: llm
+      id: 1798555717178-source-1798559204352-target
+      source: '1798555717178'
+      sourceHandle: source
+      target: '1798559204352'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: question-classifier
+      id: 1798559204352-source-1798558608396-target
+      source: '1798559204352'
+      sourceHandle: source
+      target: '1798558608396'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: knowledge-retrieval
+      id: 1798558608396-2-1798559495540-target
+      source: '1798558608396'
+      sourceHandle: '2'
+      target: '1798559495540'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1798559565000-source-1798559640976-target
+      source: '1798559565000'
+      sourceHandle: source
+      target: '1798559640976'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: llm
+      id: 1798559495540-source-1798559565000-target
+      source: '1798559495540'
+      sourceHandle: source
+      target: '1798559565000'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: knowledge-retrieval
+      id: 1798558608396-56717504-a0f3-4d35-9b1a-ae7c53de3d42-1798560172989-target
+      source: '1798558608396'
+      sourceHandle: 56717504-a0f3-4d35-9b1a-ae7c53de3d42
+      target: '1798560172989'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: code
+      id: llm-source-1798560875900-target
+      source: llm
+      sourceHandle: source
+      target: '1798560875900'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: code
+        targetType: if-else
+      id: 1798560875900-source-1798561119558-target
+      source: '1798560875900'
+      sourceHandle: source
+      target: '1798561119558'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: answer
+      id: 1798561119558-true-answer-target
+      source: '1798561119558'
+      sourceHandle: 'true'
+      target: answer
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: llm
+      id: 1798561119558-false-1798561914184-target
+      source: '1798561119558'
+      sourceHandle: 'false'
+      target: '1798561914184'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: code
+      id: 1798561914184-source-1798562041232-target
+      source: '1798561914184'
+      sourceHandle: source
+      target: '1798562041232'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: code
+        targetType: llm
+      id: 1798562041232-source-1798562133153-target
+      source: '1798562041232'
+      sourceHandle: source
+      target: '1798562133153'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: llm
+      id: 1798560172989-source-1798560355172-target
+      source: '1798560172989'
+      sourceHandle: source
+      target: '1798560355172'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: if-else
+      id: 1798560355172-source-1798562711523-target
+      source: '1798560355172'
+      sourceHandle: source
+      target: '1798562711523'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: llm
+      id: 1798562711523-true-1798561914184-target
+      source: '1798562711523'
+      sourceHandle: 'true'
+      target: '1798561914184'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: answer
+      id: 1798562711523-false-1798560513136-target
+      source: '1798562711523'
+      sourceHandle: 'false'
+      target: '1798560513136'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: knowledge-retrieval
+      id: 1798558608396-1-1798563064392-target
+      source: '1798558608396'
+      sourceHandle: '1'
+      target: '1798563064392'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: code
+      id: 1798563064392-source-1798563099377-target
+      source: '1798563064392'
+      sourceHandle: source
+      target: '1798563099377'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: code
+        targetType: if-else
+      id: 1798563099377-source-1798561119558-target
+      source: '1798563099377'
+      sourceHandle: source
+      target: '1798561119558'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: human-input
+      id: 1798562133153-source-1798563547453-target
+      source: '1798562133153'
+      sourceHandle: source
+      target: '1798563547453'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: human-input
+        targetType: answer
+      id: 1798563547453-submit-1798562166030-target
+      source: '1798563547453'
+      sourceHandle: submit
+      target: '1798562166030'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: human-input
+        targetType: llm
+      id: 1798563547453-revise-1798563640948-target
+      source: '1798563547453'
+      sourceHandle: revise
+      target: '1798563640948'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1798563640948-source-1798563705605-target
+      source: '1798563640948'
+      sourceHandle: source
+      target: '1798563705605'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: human-input
+        targetType: answer
+      id: 1798563547453-cancel-1798563722666-target
+      source: '1798563547453'
+      sourceHandle: cancel
+      target: '1798563722666'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: human-input
+        targetType: answer
+      id: 1798563547453-__timeout-1798563722666-target
+      source: '1798563547453'
+      sourceHandle: __timeout
+      target: '1798563722666'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        selected: false
+        title: 用户输入
+        type: start
+        variables: []
+      height: 73
+      id: '1798555717178'
+      position:
+        x: 0
+        y: 372.70000000000005
+      positionAbsolute:
+        x: 0
+        y: 372.70000000000005
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1798558054787'
+          - result
+        model:
+          completion_params: {}
+          mode: chat
+          name: gpt-6-luna
+          provider: langgenius/openai/openai
+        prompt_template:
+        - id: aeb0f99b-7079-4ecc-9059-74dfec150604
+          role: system
+          text: '你负责判断用户遇到的问题，以前有没有人提过。
+
+
+            下面是系统找出来的历史问题，只是可能相似，不一定相同：
+
+            {{#context#}}
+
+
+            规则：
+
+            1. 同一个功能出了同一种毛病，就算重复，说法不同没关系。只是提到同一个功能，但毛病不同，不算重复。
+
+            2. 有好几条都像，只选最像的一条。
+
+            3. 没有重复，编号就写「无」，不要硬凑。用户看到的现象必须对得上，例如一个是打不开，一个是打开后显示不对，就不算重复。如果理由只能写“可能有关”“都涉及”“比较相似”，编号也写「无」。
+
+            4. 编号只能从上面选，不能自己编。
+
+
+            只输出下面两行，不要写别的：
+
+            编号：
+
+            理由：（一句话）'
+        - id: 08851d3c-8931-471f-acb5-0738ad47f23d
+          role: user
+          text: '{{#1798559204352.text#}}'
+        selected: false
+        title: 判断重复
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: llm
+      position:
+        x: 1388
+        y: 1
+      positionAbsolute:
+        x: 1388
+        y: 1
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: '类型：Bug
+
+          这个问题以前有人提过：
+
+          {{#1798560875900.card#}}
+
+          判断理由： {{#1798560875900.reason#}}
+
+          {{#1798563099377.doc#}}'
+        selected: false
+        title: 直接回复
+        type: answer
+        variables: []
+      height: 154
+      id: answer
+      position:
+        x: 2454
+        y: 31.133333333333326
+      positionAbsolute:
+        x: 2454
+        y: 31.133333333333326
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        dataset_ids: []
+        multiple_retrieval_config:
+          reranking_enable: false
+          reranking_mode: weighted_score
+          reranking_model:
+            model: qwen3-rerank
+            provider: langgenius/tongyi/tongyi
+          score_threshold: null
+          top_k: 8
+          weights:
+            keyword_setting:
+              keyword_weight: 0
+            vector_setting:
+              embedding_model_name: text-embedding-3-small
+              embedding_provider_name: langgenius/openai/openai
+              vector_weight: 1
+            weight_type: customized
+        query_attachment_selector: []
+        query_variable_selector:
+        - '1798559204352'
+        - text
+        retrieval_mode: multiple
+        selected: false
+        title: 知识检索
+        type: knowledge-retrieval
+      height: 90
+      id: '1798558054787'
+      position:
+        x: 1046
+        y: 0
+      positionAbsolute:
+        x: 1046
+        y: 0
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        classes:
+        - id: '1'
+          label: CLASS 1
+          name: Bug：用户说清楚了是哪个功能或哪一步操作，出了什么问题，这个功能本来应该正常。没有提供报错内容也算
+        - id: '2'
+          label: CLASS 2
+          name: 新需求：现在没有这个功能，希望增加或改进
+        - id: 56717504-a0f3-4d35-9b1a-ae7c53de3d42
+          label: CLASS 3
+          name: 使用咨询：功能是正常的，用户不知道怎么用或怎么设置
+        - id: a2f1454e-777e-4e1c-be9e-415a54d694a3
+          label: CLASS 4
+          name: 信息不足：只笼统地说“连不上”“用不了”“有问题”“太慢了”，没有说是哪个功能，或者说了功能但没有说出了什么问题
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: gpt-6-luna
+          provider: langgenius/openai/openai
+        query_variable_selector:
+        - '1798559204352'
+        - text
+        selected: false
+        title: 问题分类器
+        type: question-classifier
+        vision:
+          enabled: false
+      height: 262
+      id: '1798558608396'
+      position:
+        x: 684
+        y: 278.20000000000005
+      positionAbsolute:
+        x: 684
+        y: 278.20000000000005
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            {{#sys.files#}}'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: false
+            size: 50
+        model:
+          completion_params: {}
+          mode: chat
+          name: gpt-6-luna
+          provider: langgenius/openai/openai
+        prompt_template:
+        - id: 2fb772fa-8982-4693-a0d2-b901fb33e456
+          role: system
+          text: '你是互联网公司的线上问题分诊员。用户说的信息太少，还不能判断是什么问题，你要问一句，把关键信息问出来。
+
+
+            规则：
+
+            1. 一次最多问两个问题，挑最要紧的问。
+
+            2. 优先问这些：看到了什么报错或现象、在哪个页面或功能、以前是不是正常的。
+
+            3. 用户已经说过的，不要再问。
+
+            4. 语气友好、简短，不要让人觉得是在审问。
+
+            5. 不要猜原因，也不要给解决办法。'
+        selected: false
+        title: 追问
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798558896999'
+      position:
+        x: 1046
+        y: 707
+      positionAbsolute:
+        x: 1046
+        y: 707
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: '{{#1798558896999.text#}}'
+        selected: false
+        title: 直接回复 2
+        type: answer
+        variables: []
+      height: 102
+      id: '1798559001311'
+      position:
+        x: 1388
+        y: 700
+      positionAbsolute:
+        x: 1388
+        y: 700
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            {{#sys.files#}}'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: false
+            size: 50
+        model:
+          completion_params: {}
+          mode: chat
+          name: gpt-6-luna
+          provider: langgenius/openai/openai
+        prompt_template:
+        - id: 92675e99-6020-490b-bc7f-b5ce26771fd8
+          role: system
+          text: '你负责把用户的问题整理成一段完整的话，交给后面的分诊流程。你不回答问题，也不判断类型。
+
+
+            规则：
+
+            1. 如果用户这次是在回答前面的追问，就把前面说的问题和这次补充的信息合在一起。
+
+            2. 如果用户这次说的是一件新的事，只写这件新的事，不要带上以前的问题。
+
+            3. 只写用户说过的内容，不要补充，不要猜。
+
+            4. 报错内容、编号、版本号要原样保留。
+
+            5. 用户说得笼统，就照样写得笼统。
+
+            6. 用户一次说了几件事，每件都要保留。
+
+
+            只输出整理好的话，不要加“整理如下”之类的开头。'
+        selected: false
+        title: 整理问题
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798559204352'
+      position:
+        x: 342
+        y: 365.20000000000005
+      positionAbsolute:
+        x: 342
+        y: 365.20000000000005
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        dataset_ids: []
+        multiple_retrieval_config:
+          reranking_enable: false
+          reranking_mode: weighted_score
+          reranking_model:
+            model: qwen3-rerank
+            provider: langgenius/tongyi/tongyi
+          score_threshold: null
+          top_k: 8
+          weights:
+            keyword_setting:
+              keyword_weight: 0
+            vector_setting:
+              embedding_model_name: text-embedding-3-small
+              embedding_provider_name: langgenius/openai/openai
+              vector_weight: 1
+            weight_type: customized
+        query_attachment_selector: []
+        query_variable_selector:
+        - '1798559204352'
+        - text
+        retrieval_mode: multiple
+        selected: false
+        title: 查以前的需求
+        type: knowledge-retrieval
+      height: 90
+      id: '1798559495540'
+      position:
+        x: 1046
+        y: 338
+      positionAbsolute:
+        x: 1046
+        y: 338
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1798559495540'
+          - result
+        model:
+          completion_params: {}
+          mode: chat
+          name: gpt-6-luna
+          provider: langgenius/openai/openai
+        prompt_template:
+        - id: 5687d3bf-ec9b-41c2-ab80-a5cf4cbbc71a
+          role: system
+          text: '你是互联网公司的产品助理。用户提出了一个新需求，你要把它整理成一张需求卡，方便产品经理查看。
+
+
+            下面是系统找出来的历史问题，只是可能相似，不一定相同：
+
+            {{#context#}}
+
+
+            规则：
+
+            1. 只写用户说过的内容，不要替用户编理由。没说的写「用户没说」。
+
+            2. 历史问题里，类型是「新需求」，而且想要的功能相同，才算有人提过。
+
+            3. 没有相同的就写「没有找到」，不要硬凑。
+
+            4. 编号、状态和链接只能照抄，不能自己编。
+
+            5. 不要承诺会不会做，也不要说什么时候做。
+
+
+            按这个格式回答：
+
+            类型：新需求
+
+            想要什么：（一句话）
+
+            使用场景：（在什么情况下需要）
+
+            有没有人提过：（编号和名称；没有就写「没有找到」）
+
+            状态和链接：（照抄；没有找到就不写这一行）
+
+            还要确认：（最多一个问题，问最影响判断的那个）'
+        - id: 81d18690-c097-478b-bf04-e4e4331f14b6
+          role: user
+          text: '{{#1798559204352.text#}}'
+        selected: false
+        title: 写需求卡
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798559565000'
+      position:
+        x: 1388
+        y: 339
+      positionAbsolute:
+        x: 1388
+        y: 339
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: '{{#1798559565000.text#}}'
+        selected: false
+        title: 直接回复 3
+        type: answer
+        variables: []
+      height: 102
+      id: '1798559640976'
+      position:
+        x: 1730
+        y: 332
+      positionAbsolute:
+        x: 1730
+        y: 332
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        dataset_ids: []
+        multiple_retrieval_config:
+          reranking_enable: false
+          reranking_mode: weighted_score
+          reranking_model:
+            model: qwen3-rerank
+            provider: langgenius/tongyi/tongyi
+          score_threshold: null
+          top_k: 6
+          weights:
+            keyword_setting:
+              keyword_weight: 0
+            vector_setting:
+              embedding_model_name: text-embedding-3-small
+              embedding_provider_name: langgenius/openai/openai
+              vector_weight: 1
+            weight_type: customized
+        query_attachment_selector: []
+        query_variable_selector:
+        - '1798559204352'
+        - text
+        retrieval_mode: multiple
+        selected: false
+        title: 查帮助文档
+        type: knowledge-retrieval
+      height: 90
+      id: '1798560172989'
+      position:
+        x: 1046
+        y: 531
+      positionAbsolute:
+        x: 1046
+        y: 531
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1798560172989'
+          - result
+        model:
+          completion_params: {}
+          mode: chat
+          name: gpt-6-luna
+          provider: langgenius/openai/openai
+        prompt_template:
+        - id: 28067a8c-7153-4ed5-ab8a-c49fa32b7016
+          role: system
+          text: '你是互联网公司的客服。用户想知道一个功能怎么用，你要根据帮助文档回答。
+
+
+            帮助文档里找到的内容：
+
+            {{#context#}}
+
+
+            规则：
+
+            1. 只根据上面的内容回答，不要用自己知道的来补充。
+
+            2. 上面没有答案，就写「帮助文档里没有找到，建议转给人工客服」，不要猜。
+
+            3. 有步骤就按 1、2、3 写，每步一句话。
+
+            4. 有套餐或权限限制，要告诉用户。
+
+            5. 链接只能照抄，不能自己编。
+
+
+            按这个格式回答：
+
+            类型：使用咨询
+
+            回答：
+
+            参考：（页面名称和链接；没有找到就不写这一行）'
+        - id: 6ca2b3bc-b8f9-4266-a025-40da12de371d
+          role: user
+          text: '{{#1798559204352.text#}}'
+        selected: false
+        title: 回答用法
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798560355172'
+      position:
+        x: 1388
+        y: 532
+      positionAbsolute:
+        x: 1388
+        y: 532
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: '{{#1798560355172.text#}}'
+        selected: false
+        title: 直接回复 4
+        type: answer
+        variables: []
+      height: 102
+      id: '1798560513136'
+      position:
+        x: 2092
+        y: 576
+      positionAbsolute:
+        x: 2092
+        y: 576
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        code: "import re\n\ndef main(answer: str, items: list) -> dict:\n    m = re.search(r\"\
+          编号：\\s*#?(\\d+)\", answer or \"\")\n    r = re.search(r\"理由：\\s*(.+)\",\
+          \ answer or \"\")\n    reason = r.group(1).strip() if r else \"\"\n    if\
+          \ not m:\n        return {\"found\": \"no\", \"card\": \"\", \"reason\"\
+          : reason}\n    for it in items or []:\n        c = it.get(\"content\", \"\
+          \")\n        if re.search(r\"编号：#\" + m.group(1) + r\"\\b\", c):\n     \
+          \       def get(k):\n                g = re.search(k + r\"：(.+?)(?=\\s(?:问题|说明|英文标题|类型|状态|版本|链接)：|$)\"\
+          , c, re.S)\n                return g.group(1).strip() if g else \"\"\n \
+          \           card = \"#\" + m.group(1) + \" \" + get(\"问题\") + \"\\n状态：\"\
+          \ + get(\"状态\") + \"\\n链接：\" + get(\"链接\")\n            return {\"found\"\
+          : \"yes\", \"card\": card, \"reason\": reason}\n    return {\"found\": \"\
+          no\", \"card\": \"\", \"reason\": \"模型给的编号不在检索结果里，已拦下\"}"
+        code_language: python3
+        outputs:
+          card:
+            children: null
+            type: string
+          found:
+            children: null
+            type: string
+          reason:
+            children: null
+            type: string
+        selected: false
+        title: 核对编号
+        type: code
+        variables:
+        - value_selector:
+          - llm
+          - text
+          value_type: string
+          variable: answer
+        - value_selector:
+          - '1798558054787'
+          - result
+          value_type: array[object]
+          variable: items
+      height: 52
+      id: '1798560875900'
+      position:
+        x: 1730
+        y: 19
+      positionAbsolute:
+        x: 1730
+        y: 19
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: is
+            id: 26167d0e-2821-4d2e-b220-f4482554b945
+            value: 'yes'
+            varType: string
+            variable_selector:
+            - '1798560875900'
+            - found
+          logical_operator: and
+        selected: false
+        title: 条件分支
+        type: if-else
+      height: 124
+      id: '1798561119558'
+      position:
+        x: 2092
+        y: 66.80000000000007
+      positionAbsolute:
+        x: 2092
+        y: 66.80000000000007
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        model:
+          completion_params: {}
+          mode: chat
+          name: gpt-6-luna
+          provider: langgenius/openai/openai
+        prompt_template:
+        - id: 479787a7-8418-45a6-86c8-cfef4107d56e
+          role: system
+          text: '你负责从用户的描述里，找出这个问题的影响有多大。你只负责找信息，不判断紧急程度。
+
+
+            每一项只能从给出的选项里选一个：
+
+
+            影响范围：
+
+            - 所有人：明确说了所有用户、整个产品都这样
+
+            - 部分人：一家公司、一个部门、一个团队或几个人，“全公司”也算部分人
+
+            - 一个人：只有用户自己
+
+            - 没说
+
+
+            严重程度（只看出问题的那个功能）：
+
+            - 完全不能用：这个功能一次都用不了
+
+            - 部分不能用：有时能用，或者能用但结果不对
+
+            - 小问题：只影响显示或体验，不耽误使用
+
+
+            绕过办法：有 / 没有 / 没说
+
+
+            数据风险：
+
+            - 有：数据丢失、数据泄露、钱算错了
+
+            - 没有：其他情况，或者没提到
+
+
+            规则：
+
+            1. 用户没提到的就选「没说」，不要猜。
+
+            2. 语气很急，不代表影响很大。
+
+
+            只输出下面四行，不要写别的：
+
+            影响范围：
+
+            严重程度：
+
+            绕过办法：
+
+            数据风险：'
+        - id: f22efef8-e4ab-4500-a154-314dfbf806e1
+          role: user
+          text: '{{#1798559204352.text#}}'
+        selected: false
+        title: 提取影响
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798561914184'
+      position:
+        x: 2454
+        y: 495.6666666666667
+      positionAbsolute:
+        x: 2454
+        y: 495.6666666666667
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        code: "import re\n\ndef main(info: str) -> dict:\n    def get(k):\n      \
+          \  m = re.search(k + r\"：\\s*(\\S+)\", info or \"\")\n        return m.group(1)\
+          \ if m else \"没说\"\n    scope, bad, way, data = get(\"影响范围\"), get(\"严重程度\"\
+          ), get(\"绕过办法\"), get(\"数据风险\")\n    if data == \"有\" or (bad == \"完全不能用\"\
+          \ and scope == \"所有人\"):\n        level, why = \"P0\", \"有数据风险，或所有人都完全不能用\"\
+          \n    elif bad == \"小问题\":\n        level, why = \"P3\", \"不耽误使用\"\n   \
+          \ elif way == \"有\":\n        level, why = \"P2\", \"影响使用，但有办法绕过去\"\n  \
+          \  elif bad == \"完全不能用\" or scope == \"所有人\":\n        level, why = \"P1\"\
+          , \"功能完全不能用，或影响所有人\"\n    else:\n        level, why = \"P2\", \"部分功能受影响\"\
+          \n    missing = \"、\".join(k for k, v in [(\"影响范围\", scope), (\"绕过办法\",\
+          \ way)] if v == \"没说\")\n    return {\"level\": level, \"why\": why, \"\
+          missing\": missing or \"无\"}"
+        code_language: python3
+        outputs:
+          level:
+            children: null
+            type: string
+          missing:
+            children: null
+            type: string
+          why:
+            children: null
+            type: string
+        selected: false
+        title: 算紧急程度
+        type: code
+        variables:
+        - value_selector:
+          - '1798561914184'
+          - text
+          value_type: string
+          variable: info
+      height: 52
+      id: '1798562041232'
+      position:
+        x: 2796
+        y: 513.6666666666667
+      positionAbsolute:
+        x: 2796
+        y: 513.6666666666667
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        model:
+          completion_params: {}
+          mode: chat
+          name: gpt-6-luna
+          provider: langgenius/openai/openai
+        prompt_template:
+        - id: c8bd352b-e5ee-4c33-830d-c01a44ea75f6
+          role: system
+          text: '你负责把用户遇到的问题写成工单，交给开发同事处理。
+
+
+            规则：
+
+            1. 只写用户说过的内容，不要猜原因，也不要给解决办法。
+
+            2. 用户没说的，写「用户没说」。
+
+            3. 报错内容、版本号要原样保留。
+
+            4. 标题要让人一眼看懂：哪个功能，出了什么问题。
+
+
+            按这个格式写：
+
+            标题：
+
+            现象：
+
+            什么时候出现：
+
+            报错内容：
+
+            建议处理团队：（只能选一个：前端 / 后端 / 模型与知识库 / 账号与权限；看不出来就写「待确认」）'
+        - id: de35acba-f03e-4c7c-a8e5-7c1c4ec04f9d
+          role: user
+          text: '{{#1798559204352.text#}}'
+        selected: false
+        title: 写工单
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798562133153'
+      position:
+        x: 3138
+        y: 495.6666666666667
+      positionAbsolute:
+        x: 3138
+        y: 495.6666666666667
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: '没有找到现成的答案，已整理成新工单
+
+          紧急程度：{{#1798562041232.level#}}（{{#1798562041232.why#}}）
+
+          还不清楚的：{{#1798562041232.missing#}}
+
+
+          {{#1798562133153.text#}}
+
+
+          {{#1798563099377.doc#}}'
+        selected: false
+        title: 回复：新工单
+        type: answer
+        variables: []
+      height: 190
+      id: '1798562166030'
+      position:
+        x: 3842
+        y: 146.60000000000002
+      positionAbsolute:
+        x: 3842
+        y: 146.60000000000002
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: contains
+            id: 01340157-a2f4-46ba-b820-fdd59fe6ecc7
+            value: 没有找到
+            varType: string
+            variable_selector:
+            - '1798560355172'
+            - text
+          logical_operator: and
+        selected: false
+        title: 文档有答案吗
+        type: if-else
+      height: 124
+      id: '1798562711523'
+      position:
+        x: 1730
+        y: 514
+      positionAbsolute:
+        x: 1730
+        y: 514
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        dataset_ids: []
+        multiple_retrieval_config:
+          reranking_enable: false
+          reranking_mode: weighted_score
+          reranking_model:
+            model: qwen3-rerank
+            provider: langgenius/tongyi/tongyi
+          score_threshold: null
+          top_k: 4
+          weights:
+            keyword_setting:
+              keyword_weight: 0
+            vector_setting:
+              embedding_model_name: text-embedding-3-small
+              embedding_provider_name: langgenius/openai/openai
+              vector_weight: 1
+            weight_type: customized
+        query_attachment_selector: []
+        query_variable_selector:
+        - '1798559204352'
+        - text
+        retrieval_mode: multiple
+        selected: false
+        title: 查相关用法
+        type: knowledge-retrieval
+      height: 90
+      id: '1798563064392'
+      position:
+        x: 1046
+        y: 169
+      positionAbsolute:
+        x: 1046
+        y: 169
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        code: "import re\n\ndef main(items: list) -> dict:\n    best, top = None,\
+          \ 0.0\n    for it in items or []:\n        s = (it.get(\"metadata\") or\
+          \ {}).get(\"score\") or 0\n        if float(s) > top:\n            best,\
+          \ top = it, float(s)\n    if best is None or top < 0.54:\n        return\
+          \ {\"doc\": \"\"}\n    c = best.get(\"content\", \"\")\n    def get(k):\n\
+          \        g = re.search(k + r\"：(.+?)(?=\\s(?:小节|内容|链接)：|$)\", c, re.S)\n\
+          \        return g.group(1).strip() if g else \"\"\n    return {\"doc\":\
+          \ \"可能有帮助的文档：\" + get(\"页面\") + \"（\" + get(\"小节\") + \"）\" + get(\"链接\"\
+          )}"
+        code_language: python3
+        outputs:
+          doc:
+            children: null
+            type: string
+        selected: false
+        title: 挑出最像的
+        type: code
+        variables:
+        - value_selector:
+          - '1798563064392'
+          - result
+          value_type: array[object]
+          variable: items
+      height: 52
+      id: '1798563099377'
+      position:
+        x: 1730
+        y: 188
+      positionAbsolute:
+        x: 1730
+        y: 188
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        delivery_methods:
+        - enabled: true
+          id: cdb4491e-da82-40bd-b82e-074ce8c027f2
+          type: webapp
+        form_content: '请确认这张工单：
+
+
+          紧急程度：{{#1798562041232.level#}}（{{#1798562041232.why#}}）
+
+
+          {{#1798562133153.text#}}
+
+
+          要修改的话，写在下面：
+
+
+          {{#$output.feedback#}}
+
+          '
+        inputs:
+        - default:
+            selector: []
+            type: constant
+            value: ''
+          output_variable_name: feedback
+          type: paragraph
+        selected: false
+        timeout: 3
+        timeout_unit: day
+        title: 人工确认
+        type: human-input
+        user_actions:
+        - button_style: default
+          id: submit
+          title: 确认提交
+        - button_style: default
+          id: revise
+          title: 需要修改
+        - button_style: default
+          id: cancel
+          title: 不提交
+      height: 216
+      id: '1798563547453'
+      position:
+        x: 3480
+        y: 431.6666666666667
+      positionAbsolute:
+        x: 3480
+        y: 431.6666666666667
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        model:
+          completion_params: {}
+          mode: chat
+          name: gpt-6-luna
+          provider: langgenius/openai/openai
+        prompt_template:
+        - id: ea228c69-218a-4e72-bff1-fe6c439f2c2a
+          role: system
+          text: '你负责按照同事的意见修改工单。
+
+
+            规则：
+
+            1. 只改意见里提到的地方，其他内容保持原样。
+
+            2. 意见里补充的信息，写到合适的那一行。
+
+            3. 不要猜原因，也不要增加没有人说过的内容。
+
+            4. 意见是空的，就原样输出工单。
+
+
+            用原来的格式输出修改后的完整工单，不要加别的话。'
+        - id: 48523ed8-6ece-4507-a173-18379fcb9900
+          role: user
+          text: '原来的工单：
+
+            {{#1798562133153.text#}}
+
+
+            修改意见：
+
+            {{#1798563547453.feedback#}}'
+        selected: false
+        title: 改工单
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798563640948'
+      position:
+        x: 3842
+        y: 416.6
+      positionAbsolute:
+        x: 3842
+        y: 416.6
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: '已按你的意见改好工单
+
+          紧急程度：{{#1798562041232.level#}}
+
+
+          {{#1798563640948.text#}}'
+        selected: false
+        title: 回复：已修改
+        type: answer
+        variables: []
+      height: 136
+      id: '1798563705605'
+      position:
+        x: 4184
+        y: 392.6
+      positionAbsolute:
+        x: 4184
+        y: 392.6
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: 这张工单没有提交。需要的话，重新描述一次问题就可以。
+        selected: false
+        title: 回复：未提交
+        type: answer
+        variables: []
+      height: 116
+      id: '1798563722666'
+      position:
+        x: 3842
+        y: 584.6
+      positionAbsolute:
+        x: 3842
+        y: 584.6
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    viewport:
+      x: -363.75
+      y: 349.4666666666667
+      zoom: 0.25
+  rag_pipeline_variables: []
