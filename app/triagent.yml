@@ -424,10 +424,10 @@ workflow:
         isInLoop: false
         sourceType: human-input
         targetType: answer
-      id: 1798563547453-__timeout-1798563722666-target
+      id: 1798563547453-__timeout-1799000000002-target
       source: '1798563547453'
       sourceHandle: __timeout
-      target: '1798563722666'
+      target: '1799000000002'
       targetHandle: target
       type: custom
       zIndex: 0
@@ -459,11 +459,11 @@ workflow:
         isInIteration: false
         isInLoop: false
         sourceType: human-input
-        targetType: answer
-      id: 1799000000001-__timeout-1798563722666-target
+        targetType: llm
+      id: 1799000000001-__timeout-1798561914184-target
       source: '1799000000001'
       sourceHandle: __timeout
-      target: '1798563722666'
+      target: '1798561914184'
       targetHandle: target
       type: custom
       zIndex: 0
@@ -1091,18 +1091,7 @@ workflow:
       width: 242
       zIndex: 0
     - data:
-        code: "import re\n\ndef main(answer: str, items: list) -> dict:\n    m = re.search(r\"\
-          编号：\\s*#?(\\d+)\", answer or \"\")\n    r = re.search(r\"理由：\\s*(.+)\",\
-          \ answer or \"\")\n    reason = r.group(1).strip() if r else \"\"\n    if\
-          \ not m:\n        return {\"found\": \"no\", \"card\": \"\", \"reason\"\
-          : reason}\n    for it in items or []:\n        c = it.get(\"content\", \"\
-          \")\n        if re.search(r\"编号：#\" + m.group(1) + r\"\\b\", c):\n     \
-          \       def get(k):\n                g = re.search(k + r\"：(.+?)(?=\\s(?:问题|说明|英文标题|类型|状态|版本|链接)：|$)\"\
-          , c, re.S)\n                return g.group(1).strip() if g else \"\"\n \
-          \           card = \"#\" + m.group(1) + \" \" + get(\"问题\") + \"\\n状态：\"\
-          \ + get(\"状态\") + \"\\n链接：\" + get(\"链接\")\n            return {\"found\"\
-          : \"yes\", \"card\": card, \"reason\": reason}\n    return {\"found\": \"\
-          no\", \"card\": \"\", \"reason\": \"模型给的编号不在检索结果里，已拦下\"}"
+        code: "import re\n\ndef main(answer: str, items: list) -> dict:\n    m = re.search(r\"编号：\\s*#?(\\d+)\", answer or \"\")\n    r = re.search(r\"理由：\\s*(.+)\", answer or \"\")\n    reason = r.group(1).strip() if r else \"\"\n    if not m:\n        return {\"found\": \"no\", \"card\": \"\", \"reason\": reason}\n    for it in items or []:\n        c = it.get(\"content\", \"\")\n        if re.search(r\"编号：#\" + m.group(1) + r\"\\b\", c):\n            def get(k):\n                g = re.search(k + r\"：(.+?)(?=\\s(?:问题|说明|英文标题|用户看到的现象（原文）|报错原文|类型|状态|版本|链接)：|$)\", c, re.S)\n                return g.group(1).strip() if g else \"\"\n            seen = get(\"说明\") or get(\"用户看到的现象（原文）\")\n            seen = re.sub(r\"^1\\. Is this request.*?story\\.\\s*\", \"\", seen)\n            card = \"#\" + m.group(1) + \" \" + get(\"问题\") + (\"\\n原问题描述：\" + seen if seen else \"\") + \"\\n状态：\" + get(\"状态\") + \"\\n链接：\" + get(\"链接\")\n            return {\"found\": \"yes\", \"card\": card, \"reason\": reason}\n    return {\"found\": \"no\", \"card\": \"\", \"reason\": \"模型给的编号不在检索结果里，已拦下\"}"
         code_language: python3
         outputs:
           card:
@@ -1258,18 +1247,7 @@ workflow:
       width: 242
       zIndex: 0
     - data:
-        code: "import re\n\ndef main(info: str) -> dict:\n    def get(k):\n      \
-          \  m = re.search(k + r\"：\\s*(\\S+)\", info or \"\")\n        return m.group(1)\
-          \ if m else \"没说\"\n    scope, bad, way, data = get(\"影响范围\"), get(\"严重程度\"\
-          ), get(\"绕过办法\"), get(\"数据风险\")\n    if data == \"有\" or (bad == \"完全不能用\"\
-          \ and scope == \"所有人\"):\n        level, why = \"P0\", \"有数据风险，或所有人都完全不能用\"\
-          \n    elif bad == \"小问题\":\n        level, why = \"P3\", \"不耽误使用\"\n   \
-          \ elif way == \"有\":\n        level, why = \"P2\", \"影响使用，但有办法绕过去\"\n  \
-          \  elif bad == \"完全不能用\" or scope == \"所有人\":\n        level, why = \"P1\"\
-          , \"功能完全不能用，或影响所有人\"\n    else:\n        level, why = \"P2\", \"部分功能受影响\"\
-          \n    missing = \"、\".join(k for k, v in [(\"影响范围\", scope), (\"绕过办法\",\
-          \ way)] if v == \"没说\")\n    return {\"level\": level, \"why\": why, \"\
-          missing\": missing or \"无\"}"
+        code: "import re\n\ndef main(info: str) -> dict:\n    def get(k):\n        m = re.search(k + r\"：\\s*(\\S+)\", info or \"\")\n        return m.group(1) if m else \"没说\"\n    scope, bad, way, data = get(\"影响范围\"), get(\"严重程度\"), get(\"绕过办法\"), get(\"数据风险\")\n    if data == \"有\" or (bad == \"完全不能用\" and scope == \"所有人\"):\n        level, why = \"P0\", \"有数据风险，或所有人都完全不能用\"\n    elif bad == \"小问题\":\n        level, why = \"P3\", \"不耽误使用\"\n    elif way == \"有\":\n        level, why = \"P2\", \"影响使用，但有办法绕过去\"\n    elif bad == \"完全不能用\" or scope == \"所有人\":\n        level, why = \"P1\", \"功能完全不能用，或影响所有人\"\n    else:\n        level, why = \"P2\", \"部分功能受影响\"\n    missing = \"、\".join(k for k, v in [(\"影响范围\", scope), (\"绕过办法\", way)] if v == \"没说\")\n    return {\"level\": level, \"why\": why, \"missing\": missing or \"无\"}"
         code_language: python3
         outputs:
           level:
@@ -1463,15 +1441,7 @@ workflow:
       width: 242
       zIndex: 0
     - data:
-        code: "import re\n\ndef main(items: list) -> dict:\n    best, top = None,\
-          \ 0.0\n    for it in items or []:\n        s = (it.get(\"metadata\") or\
-          \ {}).get(\"score\") or 0\n        if float(s) > top:\n            best,\
-          \ top = it, float(s)\n    if best is None or top < 0.54:\n        return\
-          \ {\"doc\": \"\"}\n    c = best.get(\"content\", \"\")\n    def get(k):\n\
-          \        g = re.search(k + r\"：(.+?)(?=\\s(?:小节|内容|链接)：|$)\", c, re.S)\n\
-          \        return g.group(1).strip() if g else \"\"\n    return {\"doc\":\
-          \ \"可能有帮助的文档：\" + get(\"页面\") + \"（\" + get(\"小节\") + \"）\" + get(\"链接\"\
-          )}"
+        code: "import re\n\ndef main(items: list) -> dict:\n    best, top = None, 0.0\n    for it in items or []:\n        s = (it.get(\"metadata\") or {}).get(\"score\") or 0\n        if float(s) > top:\n            best, top = it, float(s)\n    if best is None or top < 0.54:\n        return {\"doc\": \"\"}\n    c = best.get(\"content\", \"\")\n    def get(k):\n        g = re.search(k + r\"：(.+?)(?=\\s(?:小节|内容|链接)：|$)\", c, re.S)\n        return g.group(1).strip() if g else \"\"\n    return {\"doc\": \"可能有帮助的文档：\" + get(\"页面\") + \"（\" + get(\"小节\") + \"）\" + get(\"链接\")}"
         code_language: python3
         outputs:
           doc:
@@ -1651,6 +1621,32 @@ workflow:
       positionAbsolute:
         x: 3842
         y: 584.6
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: '工单还没有人确认，所以没有提交。内容保留在这里，需要时可以直接使用：
+
+
+          紧急程度：{{#1798562041232.level#}}（{{#1798562041232.why#}}）
+
+
+          {{#1798562133153.text#}}'
+        selected: false
+        title: 回复：无人确认
+        type: answer
+        variables: []
+      height: 116
+      id: '1799000000002'
+      position:
+        x: 3842
+        y: 764.6
+      positionAbsolute:
+        x: 3842
+        y: 764.6
       selected: false
       sourcePosition: right
       targetPosition: left
