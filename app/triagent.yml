@@ -231,11 +231,11 @@ workflow:
         isInIteration: false
         isInLoop: false
         sourceType: if-else
-        targetType: answer
-      id: 1798561119558-true-answer-target
+        targetType: human-input
+      id: 1798561119558-true-1799000000001-target
       source: '1798561119558'
       sourceHandle: 'true'
-      target: answer
+      target: '1799000000001'
       targetHandle: target
       type: custom
       zIndex: 0
@@ -431,7 +431,87 @@ workflow:
       targetHandle: target
       type: custom
       zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: human-input
+        targetType: answer
+      id: 1799000000001-same-answer-target
+      source: '1799000000001'
+      sourceHandle: same
+      target: answer
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: human-input
+        targetType: llm
+      id: 1799000000001-other-1798561914184-target
+      source: '1799000000001'
+      sourceHandle: other
+      target: '1798561914184'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: human-input
+        targetType: answer
+      id: 1799000000001-__timeout-1798563722666-target
+      source: '1799000000001'
+      sourceHandle: __timeout
+      target: '1798563722666'
+      targetHandle: target
+      type: custom
+      zIndex: 0
     nodes:
+    - data:
+        delivery_methods:
+        - enabled: true
+          id: 5b0c6a52-6f1e-4a53-9d53-2f7f7a5c1e01
+          type: webapp
+        form_content: '可能有人提过这个问题：
+
+
+          {{#1798560875900.card#}}
+
+
+          判断理由：{{#1798560875900.reason#}}
+
+
+          这和你遇到的是同一个问题吗？
+
+          '
+        inputs: []
+        selected: false
+        timeout: 3
+        timeout_unit: day
+        title: 确认是否重复
+        type: human-input
+        user_actions:
+        - button_style: default
+          id: same
+          title: 是这个问题
+        - button_style: default
+          id: other
+          title: 不是，写成新工单
+      height: 180
+      id: '1799000000001'
+      position:
+        x: 2454
+        y: -260
+      positionAbsolute:
+        x: 2454
+        y: -260
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
     - data:
         selected: false
         title: 用户输入
@@ -514,11 +594,9 @@ workflow:
     - data:
         answer: '类型：Bug
 
-          这个问题以前有人提过：
+          这个问题已经有人提过，可以在原问题下查看进展：
 
           {{#1798560875900.card#}}
-
-          判断理由： {{#1798560875900.reason#}}
 
           {{#1798563099377.doc#}}'
         selected: false
@@ -528,11 +606,11 @@ workflow:
       height: 154
       id: answer
       position:
-        x: 2454
-        y: 31.133333333333326
+        x: 2796
+        y: -240
       positionAbsolute:
-        x: 2454
-        y: 31.133333333333326
+        x: 2796
+        y: -240
       selected: false
       sourcePosition: right
       targetPosition: left
@@ -1560,7 +1638,7 @@ workflow:
       width: 242
       zIndex: 0
     - data:
-        answer: 这张工单没有提交。需要的话，重新描述一次问题就可以。
+        answer: 这次没有提交工单。需要的话，重新描述一次问题就可以。
         selected: false
         title: 回复：未提交
         type: answer
