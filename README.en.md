@@ -13,7 +13,7 @@ Built with Dify. The knowledge base holds 325 public Dify issues and 27 pages of
 | Sort the message, look for duplicates | AI | People describe the same problem in many ways |
 | Check the issue number | Code | AI can invent a number, so it must be in the search results |
 | Urgency | Code | The AI only collects the facts; fixed rules set the level |
-| Is it the same problem? | User | If the AI is wrong, or nobody answers, it becomes a new ticket |
+| Is it the same problem? | User | If the AI is wrong, it becomes a new ticket. The same route is set for when nobody answers, but it is not tested yet |
 | Submit the ticket | Person | Nothing is sent without a check |
 
 ## Test results
